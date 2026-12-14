@@ -1,0 +1,31 @@
+\begin{table}[!t]
+\centering
+\caption{Gate versus global mixing when every list is scored with the same function ($C_q$, $C_b$) or by rank ($R_\tau$), under $R_{\mathrm{ID}}$; gate decisions unchanged. Differences with 95\% shared-user bootstrap intervals; violation: share of user--seed pairs above their own BC list on the same measure. Pre-specified. On KuaiRand, G-conf $=$ EV, so the Gate $-$ G-conf row is Gate $-$ EV.}
+\label{tab:commonscore}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lccc@{}}
+\toprule
+ & $C_q$ & $C_b$ & $R_\tau$ \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{KuaiRec}} \\
+BC / EV & 0.416 / 0.445 & 0.432 / 0.466 & 0.473 / 0.505 \\
+G-conf / G-acc & 0.385 / 0.383 & 0.436 / 0.430 & 0.493 / 0.488 \\
+Gate & 0.378 & 0.399 & 0.436 \\
+Gate $-$ G-conf & $-0.0077$ [$-0.0103$, $-0.0050$] & $-0.0366$ [$-0.0391$, $-0.0341$] & $-0.0572$ [$-0.0605$, $-0.0540$] \\
+Gate $-$ G-acc & $-0.0048$ [$-0.0071$, $-0.0025$] & $-0.0311$ [$-0.0336$, $-0.0286$] & $-0.0522$ [$-0.0554$, $-0.0489$] \\
+Violation: Gate & 25.4\% & 26.6\% & 30.6\% \\
+Violation: G-conf / G-acc & 39.6\% / 38.7\% & 49.6\% / 47.8\% & 53.8\% / 52.8\% \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{KuaiRand}} \\
+BC / EV & 0.437 / 0.397 & 0.506 / 0.419 & 0.563 / 0.506 \\
+G-acc & 0.378 & 0.456 & 0.509 \\
+Gate & 0.382 & 0.410 & 0.489 \\
+Gate $-$ G-conf & $-0.0150$ [$-0.0217$, $-0.0092$] & $-0.0092$ [$-0.0139$, $-0.0038$] & $-0.0160$ [$-0.0214$, $-0.0103$] \\
+Gate $-$ G-acc & $+0.0040$ [$-0.0057$, $+0.0144$] & $-0.0453$ [$-0.0629$, $-0.0272$] & $-0.0198$ [$-0.0257$, $-0.0144$] \\
+Violation: Gate & 28.3\% & 10.8\% & 23.8\% \\
+Violation: G-conf / G-acc & 38.8\% / 31.2\% & 24.4\% / 30.7\% & 33.5\% / 34.5\% \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,67 @@
+{
+ "S_sanity_instrument_sensitive": true,
+ "S_by_control": {
+  "svd64": true,
+  "mf": true
+ },
+ "P_controls": {
+  "svd64@warm": false,
+  "mf@warm": false,
+  "mf@mf": false,
+  "svd64@teststart": true,
+  "mf@teststart": true
+ },
+ "P_passing_controls": [
+  "svd64@teststart",
+  "mf@teststart"
+ ],
+ "P_any_control_passes": true,
+ "reference_verdicts": {
+  "minilm_id@teststart": "fails",
+  "mml12@teststart": "fails",
+  "bgezh@teststart": "fails"
+ },
+ "completion_bgezh": {
+  "AG": [
+   0.5021961547903394,
+   [
+    0.5010487633053227,
+    0.5033135881666133
+   ]
+  ],
+  "SM": [
+   0.45498223962225415,
+   [
+    0.4525429280162992,
+    0.4573403527874223
+   ]
+  ],
+  "SMD": [
+   0.49506790478160023,
+   [
+    0.49346254997211586,
+    0.49665896412998217
+   ]
+  ],
+  "wall_R": [
+   0.46303413498531937,
+   [
+    0.4618359065195899,
+    0.46422798357929396
+   ]
+  ],
+  "wall_A": [
+   0.4576521363389929,
+   [
+    0.4567990102652268,
+    0.4585747170108345
+   ]
+  ]
+ },
+ "holdout_sizes": {
+  "history": 6018555,
+  "held": 1504634,
+  "users": 7176
+ },
+ "n_warm_items": 8599
+}

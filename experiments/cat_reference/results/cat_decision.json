@@ -1,0 +1,32 @@
+{
+ "Q1_constant_share": [
+  {
+   "arm": "BC",
+   "constant_share": 0.09866220735785954
+  },
+  {
+   "arm": "EV",
+   "constant_share": 0.05936454849498328
+  },
+  {
+   "arm": "PU",
+   "constant_share": 0.12090301003344482
+  },
+  {
+   "arm": "G-conf",
+   "constant_share": 0.09866220735785954
+  },
+  {
+   "arm": "G-acc",
+   "constant_share": 0.0729375696767001
+  }
+ ],
+ "Q1_pass": false,
+ "Q2_EV_minus_BC": "reproduced",
+ "Q3_gate_advantage_holds": true,
+ "Q3_by_comparator": {
+  "G-conf": true,
+  "G-acc": true
+ },
+ "primary_contrasts_file": "repo\\experiments\\cat_reference\\results\\cat\\primary_contrasts.csv"
+}

@@ -1,0 +1,28 @@
+\begin{table}[!t]
+\centering
+\caption{Stronger comparators under $R_{\mathrm{ID}}$ (ten-seed means). Gate-bin: per-user binary fallback ($\alpha\in\{0,\alpha_{\max}\}$). Cal-$\lambda$: semantic re-ranker $s_\lambda=(1-\lambda)\hat q+\lambda\hat a$; Cal-acc is the pre-specified arm with $\lambda$ matched to Gate's validation NDCG@10 ($\lambda=0.45$--$0.55$ on KuaiRec; $\lambda=0$, i.e.\ EV, on KuaiRand); Cal-val is $\lambda$ chosen on validation as the lowest validation $R_\tau$ among weights whose validation NDCG@10 is at least Gate's (exploratory); the other Cal rows are points of the test $\lambda$ sweep, reported descriptively (on KuaiRand, where $R_{\mathrm{ID}}$ is near-null, the conflict values of the $\lambda=0.35$ point carry little semantic meaning). Viol.: share of user--seed pairs whose $R_\tau$ (or $C_b$) exceeds their BC list's. Conf: list conflict (main text, Definition 1). Lower is better for all conflict columns and Viol.}
+\label{tab:comparators}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+Data & Arm & NDCG@10 & Conf & $C_q$ & $C_b$ & $R_\tau$ & Viol.\ ($R_\tau$) & Viol.\ ($C_b$) \\
+\midrule
+KuaiRec & BC & 0.0493 & 0.432 & 0.416 & 0.432 & 0.473 & -- & -- \\
+ & Gate & 0.0586 & 0.366 & 0.378 & 0.399 & 0.436 & 30.6\% & 26.6\% \\
+ & Gate-bin & 0.0562 & 0.383 & 0.384 & 0.410 & 0.449 & 18.0\% & 16.3\% \\
+ & Cal-acc & 0.0609 & 0.453 & 0.590 & 0.537 & 0.472 & 49.5\% & 71.8\% \\
+ & Cal-val ($\lambda=0.45$--$0.50$) & 0.0609 & 0.453 & 0.588 & 0.536 & 0.473 & 49.5\% & 71.9\% \\
+ & Cal, $\lambda=0.90$ & 0.0613 & 0.366 & 0.510 & 0.444 & 0.357 & 30.3\% & 53.1\% \\
+ & Cal, $\lambda=0.95$ & 0.0609 & 0.317 & 0.479 & 0.433 & 0.276 & 18.7\% & 51.6\% \\
+\midrule
+KuaiRand & BC & 0.0092 & 0.506 & 0.437 & 0.506 & 0.563 & -- & -- \\
+ & Gate & 0.0110 & 0.393 & 0.382 & 0.410 & 0.489 & 23.8\% & 10.8\% \\
+ & Gate-bin & 0.0111 & 0.399 & 0.387 & 0.416 & 0.497 & 19.9\% & 9.0\% \\
+ & Cal-acc ($=$ EV) & 0.0112 & 0.397 & 0.397 & 0.419 & 0.506 & 33.5\% & 24.4\% \\
+ & Cal-val ($\lambda=0.85$) & 0.0108 & 0.252 & 0.497 & 0.434 & 0.307 & 7.7\% & 26.9\% \\
+ & Cal, $\lambda=0.35$ & 0.0125 & 0.269 & 0.468 & 0.433 & 0.327 & 7.9\% & 26.9\% \\
+\bottomrule
+\end{tabular}}
+\end{table}

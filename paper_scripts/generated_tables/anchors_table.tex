@@ -1,0 +1,17 @@
+\begin{table}[!t]
+\centering
+\caption{Anchor lists under $R_{\mathrm{ID}}$ (ten-seed means). Semantic-only: top-10 candidates by $a_{u,i}$; random: uniformly random candidates. Conf of the semantic-only list is zero by construction and undefined for random lists (no policy scores). $C_{\mathrm{rank}}$: conflict with rank-position scores in place of $f$ (dropped as a measure because it ranks the KuaiRec semantic-only list above random lists). $R_\tau$: rank disagreement; Close: semantic closeness.}
+\label{tab:anchors}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Data & Anchor & Conf & $C_{\mathrm{rank}}$ & $R_\tau$ & Close \\
+\midrule
+KuaiRec & Semantic-only & 0 & 0.411 & 0.141 & 0.982 \\
+KuaiRec & Random & -- & 0.390 & 0.501 & 0.950 \\
+KuaiRand & Semantic-only & 0 & 0.107 & 0.000 & 0.988 \\
+KuaiRand & Random & -- & 0.382 & 0.500 & 0.967 \\
+\bottomrule
+\end{tabular}
+\end{table}

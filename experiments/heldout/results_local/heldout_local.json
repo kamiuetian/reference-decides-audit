@@ -1,0 +1,467 @@
+{
+ "L1": {
+  "means": {
+   "BC": {
+    "kl": 2.70063,
+    "ndcg@10": 0.04927
+   },
+   "G-acc": {
+    "kl": 2.60264,
+    "ndcg@10": 0.05733
+   },
+   "G-conf": {
+    "kl": 2.61009,
+    "ndcg@10": 0.05893
+   },
+   "PU": {
+    "kl": 2.61971,
+    "ndcg@10": 0.05855
+   },
+   "PU-gauss": {
+    "kl": 2.66029,
+    "ndcg@10": 0.05941
+   },
+   "PU-perm": {
+    "kl": 2.66869,
+    "ndcg@10": 0.05814
+   }
+  },
+  "contrasts": [
+   {
+    "contrast": "PU - PU-perm",
+    "measure": "kl",
+    "effect": -0.04898,
+    "ci_low": -0.05712,
+    "ci_high": -0.0408,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0016
+   },
+   {
+    "contrast": "PU - PU-perm",
+    "measure": "ndcg@10",
+    "effect": 0.00041,
+    "ci_low": -0.00117,
+    "ci_high": 0.00203,
+    "tail": 0.61874,
+    "n_draws": 10000,
+    "holm_tail": 1.0
+   },
+   {
+    "contrast": "PU - PU-gauss",
+    "measure": "kl",
+    "effect": -0.04058,
+    "ci_low": -0.04865,
+    "ci_high": -0.03245,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0016
+   },
+   {
+    "contrast": "PU - PU-gauss",
+    "measure": "ndcg@10",
+    "effect": -0.00086,
+    "ci_low": -0.00256,
+    "ci_high": 0.00082,
+    "tail": 0.30997,
+    "n_draws": 10000,
+    "holm_tail": 0.92991
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "kl",
+    "effect": 0.01707,
+    "ci_low": 0.00971,
+    "ci_high": 0.02466,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0016
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "ndcg@10",
+    "effect": 0.00122,
+    "ci_low": -0.00024,
+    "ci_high": 0.00268,
+    "tail": 0.10179,
+    "n_draws": 10000,
+    "holm_tail": 0.40716
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "kl",
+    "effect": 0.00962,
+    "ci_low": 0.00227,
+    "ci_high": 0.01709,
+    "tail": 0.011,
+    "n_draws": 10000,
+    "holm_tail": 0.05499
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "ndcg@10",
+    "effect": -0.00038,
+    "ci_low": -0.00179,
+    "ci_high": 0.00106,
+    "tail": 0.60214,
+    "n_draws": 10000,
+    "holm_tail": 1.0
+   }
+  ]
+ },
+ "integrity_kuairand_ndcg_maxdiff": 0.0,
+ "L2_forward": {
+  "means": {
+   "BC": {
+    "own": 0.33788,
+    "c_b": 0.33788,
+    "r_tau": 0.47578,
+    "ndcg@10": 0.00923,
+    "viol_own": 0.0,
+    "viol_c_b": 0.0,
+    "viol_r_tau": 0.0
+   },
+   "G-acc": {
+    "own": 0.42904,
+    "c_b": 0.42878,
+    "r_tau": 0.50602,
+    "ndcg@10": 0.01094,
+    "viol_own": 0.7374,
+    "viol_c_b": 0.753,
+    "viol_r_tau": 0.53482
+   },
+   "G-conf": {
+    "own": 0.50129,
+    "c_b": 0.48465,
+    "r_tau": 0.5256,
+    "ndcg@10": 0.01121,
+    "viol_own": 0.892,
+    "viol_c_b": 0.8372,
+    "viol_r_tau": 0.59186
+   },
+   "PU": {
+    "own": 0.45707,
+    "c_b": 0.45268,
+    "r_tau": 0.51409,
+    "ndcg@10": 0.01104,
+    "viol_own": 0.7325,
+    "viol_c_b": 0.7127,
+    "viol_r_tau": 0.50824
+   },
+   "PU-tag": {
+    "own": 0.30507,
+    "c_b": 0.32416,
+    "r_tau": 0.40321,
+    "ndcg@10": 0.01053,
+    "viol_own": 0.0,
+    "viol_c_b": 0.2432,
+    "viol_r_tau": 0.10873
+   }
+  },
+  "contrasts": [
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "effect": 0.02803,
+    "ci_low": -0.01123,
+    "ci_high": 0.06637,
+    "tail": 0.17058,
+    "n_draws": 10000,
+    "holm_tail": 0.85291
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "effect": 0.0239,
+    "ci_low": -0.00688,
+    "ci_high": 0.0539,
+    "tail": 0.13639,
+    "n_draws": 10000,
+    "holm_tail": 0.81832
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "effect": 0.00576,
+    "ci_low": -0.00463,
+    "ci_high": 0.01759,
+    "tail": 0.29177,
+    "n_draws": 10000,
+    "holm_tail": 1.0
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "ndcg@10",
+    "effect": 0.0001,
+    "ci_low": -0.00096,
+    "ci_high": 0.00122,
+    "tail": 0.86571,
+    "n_draws": 10000,
+    "holm_tail": 1.0
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "effect": -0.04422,
+    "ci_low": -0.06217,
+    "ci_high": -0.02771,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0024
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "effect": -0.03197,
+    "ci_low": -0.04453,
+    "ci_high": -0.02047,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0024
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "effect": -0.00786,
+    "ci_low": -0.01444,
+    "ci_high": -0.00172,
+    "tail": 0.0126,
+    "n_draws": 10000,
+    "holm_tail": 0.08819
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "ndcg@10",
+    "effect": -0.00017,
+    "ci_low": -0.00145,
+    "ci_high": 0.00103,
+    "tail": 0.79712,
+    "n_draws": 10000,
+    "holm_tail": 1.0
+   },
+   {
+    "contrast": "PU - PU-tag",
+    "measure": "own",
+    "effect": 0.152,
+    "ci_low": 0.13416,
+    "ci_high": 0.16887,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0024
+   },
+   {
+    "contrast": "PU - PU-tag",
+    "measure": "c_b",
+    "effect": 0.12852,
+    "ci_low": 0.11495,
+    "ci_high": 0.14179,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0024
+   },
+   {
+    "contrast": "PU - PU-tag",
+    "measure": "r_tau",
+    "effect": 0.10461,
+    "ci_low": 0.09437,
+    "ci_high": 0.11489,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0024
+   },
+   {
+    "contrast": "PU - PU-tag",
+    "measure": "ndcg@10",
+    "effect": 0.00051,
+    "ci_low": -0.00113,
+    "ci_high": 0.00217,
+    "tail": 0.54375,
+    "n_draws": 10000,
+    "holm_tail": 1.0
+   }
+  ]
+ },
+ "L2_reverse": {
+  "means": {
+   "BC": {
+    "own": 0.50624,
+    "c_b": 0.50624,
+    "r_tau": 0.56309,
+    "ndcg@10": 0.00923,
+    "viol_own": 0.0,
+    "viol_c_b": 0.0,
+    "viol_r_tau": 0.0
+   },
+   "G-acc": {
+    "own": 0.48241,
+    "c_b": 0.47051,
+    "r_tau": 0.53892,
+    "ndcg@10": 0.01003,
+    "viol_own": 0.3836,
+    "viol_c_b": 0.2832,
+    "viol_r_tau": 0.3936
+   },
+   "G-conf": {
+    "own": 0.50624,
+    "c_b": 0.50624,
+    "r_tau": 0.56309,
+    "ndcg@10": 0.00923,
+    "viol_own": 0.0,
+    "viol_c_b": 0.0,
+    "viol_r_tau": 0.0
+   },
+   "PU": {
+    "own": 0.48446,
+    "c_b": 0.48091,
+    "r_tau": 0.53,
+    "ndcg@10": 0.01053,
+    "viol_own": 0.232,
+    "viol_c_b": 0.1902,
+    "viol_r_tau": 0.2018
+   },
+   "PU-rid": {
+    "own": 0.39254,
+    "c_b": 0.41026,
+    "r_tau": 0.48948,
+    "ndcg@10": 0.01104,
+    "viol_own": 0.0,
+    "viol_c_b": 0.1078,
+    "viol_r_tau": 0.238
+   }
+  },
+  "contrasts": [
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "effect": 0.00205,
+    "ci_low": -0.01153,
+    "ci_high": 0.0234,
+    "tail": 0.87731,
+    "n_draws": 10000,
+    "holm_tail": 1.0
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "effect": 0.0104,
+    "ci_low": 0.00076,
+    "ci_high": 0.02417,
+    "tail": 0.0286,
+    "n_draws": 10000,
+    "holm_tail": 0.17158
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "effect": -0.00893,
+    "ci_low": -0.01858,
+    "ci_high": 0.00171,
+    "tail": 0.09739,
+    "n_draws": 10000,
+    "holm_tail": 0.38956
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "ndcg@10",
+    "effect": 0.00051,
+    "ci_low": -0.00072,
+    "ci_high": 0.00176,
+    "tail": 0.42756,
+    "n_draws": 10000,
+    "holm_tail": 1.0
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "effect": -0.02178,
+    "ci_low": -0.02748,
+    "ci_high": -0.01607,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0024
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "effect": -0.02533,
+    "ci_low": -0.03059,
+    "ci_high": -0.0201,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0024
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "effect": -0.03309,
+    "ci_low": -0.04006,
+    "ci_high": -0.0261,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0024
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "ndcg@10",
+    "effect": 0.0013,
+    "ci_low": 0.00011,
+    "ci_high": 0.00249,
+    "tail": 0.0336,
+    "n_draws": 10000,
+    "holm_tail": 0.17158
+   },
+   {
+    "contrast": "PU - PU-rid",
+    "measure": "own",
+    "effect": 0.09192,
+    "ci_low": 0.07947,
+    "ci_high": 0.10405,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0024
+   },
+   {
+    "contrast": "PU - PU-rid",
+    "measure": "c_b",
+    "effect": 0.07065,
+    "ci_low": 0.06385,
+    "ci_high": 0.07778,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0024
+   },
+   {
+    "contrast": "PU - PU-rid",
+    "measure": "r_tau",
+    "effect": 0.04052,
+    "ci_low": 0.03232,
+    "ci_high": 0.04857,
+    "tail": 0.0002,
+    "n_draws": 10000,
+    "holm_tail": 0.0024
+   },
+   {
+    "contrast": "PU - PU-rid",
+    "measure": "ndcg@10",
+    "effect": -0.00051,
+    "ci_low": -0.00217,
+    "ci_high": 0.00113,
+    "tail": 0.54375,
+    "n_draws": 10000,
+    "holm_tail": 1.0
+   }
+  ]
+ },
+ "L2a_decision": {
+  "effect": 0.005759447492070292,
+  "ci": [
+   -0.004633346188614821,
+   0.017593722284499423
+  ],
+  "p_raw_tail": 0.29177082291770823,
+  "ndcg_diff_lower": -0.0009576463002531267,
+  "ndcg_guard": -0.00010942296368416675,
+  "note": "Holm across the primary family is applied after the Kaggle part; reported raw here.",
+  "partly_supported_if_holm_ok": false
+ }
+}

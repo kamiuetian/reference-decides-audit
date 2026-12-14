@@ -1,0 +1,74 @@
+{
+ "minilm_id": {
+  "V2_history_auc": {
+   "auc": 0.4886537197123212,
+   "ci": [
+    0.4866931757725589,
+    0.4907174900933176
+   ],
+   "n_users": 7176
+  },
+  "V1_category_coherence": {
+   "precision": 0.6137666666666667,
+   "base_rate": 0.051055561137345516,
+   "ratio": 12.021543843491633,
+   "diff_ci": [
+    0.5501487178070263,
+    0.5752400874945577
+   ],
+   "n_query": 3000,
+   "n_categories": 39
+  }
+ },
+ "mml12": {
+  "V2_history_auc": {
+   "auc": 0.46786496177825354,
+   "ci": [
+    0.4664037386048473,
+    0.46922740108708466
+   ],
+   "n_users": 7176
+  },
+  "V1_category_coherence": {
+   "precision": 0.5836666666666667,
+   "base_rate": 0.051055561137345516,
+   "ratio": 11.431990045051784,
+   "diff_ci": [
+    0.5198052730332563,
+    0.5452409208278911
+   ],
+   "n_query": 3000,
+   "n_categories": 39
+  }
+ },
+ "bgezh": {
+  "V2_history_auc": {
+   "auc": 0.47611728380010376,
+   "ci": [
+    0.47463075651920883,
+    0.47755046051895766
+   ],
+   "n_users": 7176
+  },
+  "V1_category_coherence": {
+   "precision": 0.6382,
+   "base_rate": 0.051055561137345516,
+   "ratio": 12.500107447319328,
+   "diff_ci": [
+    0.574995341019458,
+    0.599744268311062
+   ],
+   "n_query": 3000,
+   "n_categories": 39
+  }
+ },
+ "exploratory_override": "bgezh",
+ "decision": {
+  "passes": {
+   "mml12": false,
+   "bgezh": false,
+   "minilm_id": false
+  },
+  "chosen": "bgezh"
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "D1_positive_control_passes": false,
+ "D1_svd64_w3": {
+  "R": {
+   "auc": 0.4999376270942758,
+   "ci": [
+    0.49609483096269186,
+    0.5034727563978036
+   ],
+   "n_users": 7176
+  },
+  "A": {
+   "auc": 0.5201891296416914,
+   "ci": [
+    0.5170434207258846,
+    0.5232169138468741
+   ],
+   "n_users": 7176
+  }
+ },
+ "D1_consequence": "Plan: the paper must not claim anti-predictiveness; it may only state that history similarity was not shown to be predictive.",
+ "D2_conditions": {
+  "mml12": {
+   "R@w1": true,
+   "A@w1": true,
+   "R@w3": true,
+   "A@w3": true,
+   "R@w10": true,
+   "A@w10": true,
+   "R@wall": true,
+   "A@wall": true,
+   "AG@w3": true,
+   "SMD@w3": true
+  },
+  "bgezh": {
+   "R@w1": true,
+   "A@w1": true,
+   "R@w3": true,
+   "A@w3": true,
+   "R@w10": true,
+   "A@w10": true,
+   "R@wall": null,
+   "A@wall": null,
+   "AG@w3": null,
+   "SMD@w3": null
+  }
+ },
+ "D2_complete": false,
+ "D2_holds_in_all_computed_conditions": true,
+ "D2_not_computed": {
+  "mml12": [],
+  "bgezh": [
+   "R@wall",
+   "A@wall",
+   "AG@w3",
+   "SMD@w3"
+  ]
+ },
+ "D2_robust": false,
+ "D2_note": "Descriptive only: D1 failed, so no anti-predictive claim is made regardless of D2.",
+ "sources": {
+  "svd64": "validity_hard.json",
+  "minilm_id": "validity_hard.json",
+  "mml12": "validity_hard.json",
+  "bgezh": "log (reference not completed: 12-hour Kaggle limit)"
+ }
+}

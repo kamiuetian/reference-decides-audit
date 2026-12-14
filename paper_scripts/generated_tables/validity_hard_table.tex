@@ -1,0 +1,19 @@
+\begin{table*}[!t]
+\centering
+\caption{Validity hardening on KuaiRec (pre-specified). Per-user AUC of history similarity for held-out positives against 50 random unseen items (R) and against unseen items within $\pm25$ popularity ranks (A), with the history state the normalized sum of the last 1, 3, or 10 training items or of all of them. AG: negatives matched on upload week and popularity (window 3; balance between positives and matched negatives: log-popularity AUC 0.508, upload-day AUC 0.534). SM: fully observed small matrix, liked (watch ratio $\ge2$) against rejected ($<0.5$). SMD: the same within deciles of video duration, liked and rejected at each decile's 80th and 20th watch-ratio percentiles (1,411 users; residual duration AUC between liked and rejected 0.456). The positive control is a rank-64 truncated SVD of the binary training matrix (training interactions only; 1,359 of 9,958 items have none and receive a zero vector). Decision rule D1: the positive control must have a lower 95\% bound above 0.55 on R and A at window 3; it has 0.496 and 0.517, so D1 fails. 2,000-draw user bootstrap; every 95\% interval has half-width at most 0.004. $^{\dagger}$Computed in the second run (Table~\ref{tab:pc2}) because the first reached the 12-hour compute limit during the bge reference (protocol deviation, S1).}
+\label{tab:validityhard}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{R, history window} & \multicolumn{4}{c}{A, history window} & & & \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+Reference & 1 & 3 & 10 & all & 1 & 3 & 10 & all & AG & SM & SMD \\
+\midrule
+Positive control (SVD-64) & 0.501 & 0.500 & 0.493 & 0.405 & 0.518 & 0.520 & 0.515 & 0.430 & 0.526 & 0.491 & 0.485 \\
+$R_{\mathrm{ID}}$ (category-ID strings) & 0.486 & 0.487 & 0.487 & 0.489 & 0.483 & 0.484 & 0.483 & 0.482 & 0.505 & 0.536 & 0.500 \\
+$R_{\mathrm{text\text{-}ml}}$ (multilingual) & 0.476 & 0.468 & 0.460 & 0.455 & 0.473 & 0.464 & 0.455 & 0.449 & 0.490 & 0.472 & 0.497 \\
+$R_{\mathrm{text\text{-}bge}}$ (Chinese) & 0.483 & 0.476 & 0.469 & 0.463$^{\dagger}$ & 0.481 & 0.472 & 0.464 & 0.458$^{\dagger}$ & 0.502$^{\dagger}$ & 0.455$^{\dagger}$ & 0.495$^{\dagger}$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

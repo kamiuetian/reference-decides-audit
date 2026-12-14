@@ -1,0 +1,94 @@
+{
+ "dataset": "kuairand",
+ "plan_sha256": "81c69a91b91bb9fdd76ef6766a11d3bff355cf967e676fa46830f979f832048f",
+ "module_sha": {
+  "gate_variants.py": "b4d367ccc315220eabce205c98ebe4fd86b56fe3e1c8786e719cc90e85a1ded0",
+  "dense_reference.py": "d4a083b86097aa13dc565eadc2538333ca3329af6cd11bcb855ea552751277d6",
+  "common_score.py": "6e3770b1716627adebba40dc59672f4a26e59cea32683a79eae3464f2967bc80"
+ },
+ "seeds": [
+  101,
+  211,
+  307,
+  419,
+  523,
+  631,
+  743,
+  857,
+  967,
+  1087
+ ],
+ "n_draws": 10000,
+ "log": [
+  {
+   "seed": 101,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 1.0,
+   "G-acc_alpha": 1.0,
+   "seconds": 76.76603174209595
+  },
+  {
+   "seed": 211,
+   "selected_alpha_max_dense": 0.75,
+   "G-conf_alpha": 1.0,
+   "G-acc_alpha": 1.0,
+   "seconds": 71.88299894332886
+  },
+  {
+   "seed": 307,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 1.0,
+   "G-acc_alpha": 0.3,
+   "seconds": 69.45228147506714
+  },
+  {
+   "seed": 419,
+   "selected_alpha_max_dense": 0.75,
+   "G-conf_alpha": 1.0,
+   "G-acc_alpha": 0.2,
+   "seconds": 68.65113019943237
+  },
+  {
+   "seed": 523,
+   "selected_alpha_max_dense": 0.75,
+   "G-conf_alpha": 1.0,
+   "G-acc_alpha": 0.25,
+   "seconds": 67.36061787605286
+  },
+  {
+   "seed": 631,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 1.0,
+   "G-acc_alpha": 0.25,
+   "seconds": 68.74509716033936
+  },
+  {
+   "seed": 743,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 1.0,
+   "G-acc_alpha": 0.25,
+   "seconds": 66.14863467216492
+  },
+  {
+   "seed": 857,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 1.0,
+   "G-acc_alpha": 0.2,
+   "seconds": 65.87243223190308
+  },
+  {
+   "seed": 967,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 1.0,
+   "G-acc_alpha": 1.0,
+   "seconds": 64.91193675994873
+  },
+  {
+   "seed": 1087,
+   "selected_alpha_max_dense": 0.75,
+   "G-conf_alpha": 1.0,
+   "G-acc_alpha": 0.95,
+   "seconds": 65.48576831817627
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "dataset": "kuairec",
+ "processed_dir": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/data/processed/kuairec",
+ "interactions_rows": 12529113,
+ "interactions_columns": [
+  "user_id",
+  "item_id",
+  "timestamp",
+  "label",
+  "play_time",
+  "play_time_norm"
+ ],
+ "col_label": {
+  "mean": 1.0,
+  "nonzero_share": 1.0,
+  "n_unique": 1
+ },
+ "col_play_time": {
+  "mean": 9024.704981509864,
+  "nonzero_share": 0.9808337589420736,
+  "n_unique": 113580
+ },
+ "col_play_time_norm": {
+  "mean": 0.3830297819070276,
+  "nonzero_share": 0.9808337589420736,
+  "n_unique": 20534
+ },
+ "items_rows": 9958,
+ "items_columns": [
+  "item_id",
+  "item_raw",
+  "title",
+  "item_features"
+ ],
+ "title_nonempty_share": 0.0,
+ "item_features_nonempty_share": 1.0,
+ "item_text_examples": [
+  {
+   "title": "",
+   "item_features": "feat=[9]"
+  },
+  {
+   "title": "",
+   "item_features": "feat=[28]"
+  },
+  {
+   "title": "",
+   "item_features": "feat=[25]"
+  },
+  {
+   "title": "",
+   "item_features": "feat=[9, 28]"
+  },
+  {
+   "title": "",
+   "item_features": "feat=[6]"
+  },
+  {
+   "title": "",
+   "item_features": "feat=[1, 8]"
+  },
+  {
+   "title": "",
+   "item_features": "feat=[1]"
+  },
+  {
+   "title": "",
+   "item_features": "feat=[19, 28]"
+  }
+ ],
+ "item_text_contains_chinese_share": 0.0,
+ "split_rows": {
+  "train": 7523189,
+  "val": 2502962,
+  "test": 2502962
+ },
+ "index_files": [
+  "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/indices/kuairec/llm-st-all-MiniLM-L6-v2/meta.json",
+  "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/indices/kuairec/llm-st-all-MiniLM-L6-v2/meta.json"
+ ],
+ "iql_config_seed101": {
+  "bandit": {
+   "click_weight": 0.25,
+   "conflict_penalty": 0.16,
+   "conflict_penalty_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+   ],
+   "dwell_weight": 0.25,
+   "epochs": 3,
+   "follow_weight": 0.45,
+   "gamma": 0.95,
+   "generalizer_epochs": 8,
+   "generalizer_lr": 0.03,
+   "generalizer_rank": 16,
+   "generalizer_reg": 0.01,
+   "head_fraction": 0.1,
+   "iql_mix_weight_grid": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+   ],
+   "lambda_pop": 0.1,
+   "learned_q_topk_integrity_method": "iql_safety_constrained",
+   "like_weight": 0.35,
+   "min_learned_q_coverage": 0.9,
+   "min_q_ablation_divergence": 0.01,
+   "q_generalizer": "low_rank",
+   "q_score_weight": 0.35,
+   "q_score_weight_grid": [
+    0.2,
+    0.35,
+    0.5
+   ],
+   "q_weight_selection_k": 10,
+   "rating_weight": 0.5,
+   "require_learned_q_integrity": true,
+   "reward_mode": "shaped",
+   "safety_conflict_absolute_margin": 0.0,
+   "safety_constrained": true,
+   "safety_utility_relative_margin": 0.01,
+   "safety_validation_bootstraps": 1000,
+   "safety_validation_confidence": 0.95,
+   "semantic_weight": 0.28,
+   "sparse_user_threshold": 18,
+   "tail_bonus": 0.05,
+   "tau": 0.7,
+   "validation_ndcg_relative_tolerance": 0.01
+  },
+  "bandit_config_hash": "bd182a4888e93c7f",
+  "candidate_config_hash": "bfb403024142f2f2",
+  "candidate_content_sha256": "36761e078ac2801ccb58d59ab9df996f327e020b27425f0dbfddb632fa6fa5e8",
+  "schema_version": "seeded_statistics_v1",
+  "shuffle_iql_transitions": true,
+  "training_seed": 101
+ },
+ "seed_unit_manifest_keys": [
+  "bootstrap_seed",
+  "candidate_content_sha256",
+  "candidates_path",
+  "complete",
+  "completed_unix",
+  "dataset",
+  "m3_config_hash",
+  "m4_config_hash",
+  "m5_config_hash",
+  "ope_qsources",
+  "ope_weight_clips",
+  "parent_candidate_content_sha256",
+  "protocol_revision",
+  "requires_learned_q_integrity",
+  "requires_safety_constraint",
+  "schema_version",
+  "training_seed",
+  "variant"
+ ],
+ "candidates_path": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl",
+ "candidate_record_keys": [
+  "ann_confidence",
+  "ann_scores",
+  "candidate_scores",
+  "candidates",
+  "cf_scores",
+  "history_len",
+  "user_id"
+ ],
+ "reference_field_used": "ann_scores",
+ "reference_nonzero_share_of_candidates": 0.1973385445629244,
+ "reference_users": 7176,
+ "reference_users_all_zero": 0,
+ "mean_pool_size": 219.77522296544035,
+ "top10_reference_zero_share": 0.9852982162764772,
+ "top10_lists_all_zero_reference": 6471,
+ "top10_lists": 7176
+}

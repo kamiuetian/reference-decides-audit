@@ -1,0 +1,30 @@
+\begin{table*}[!t]
+\centering
+\caption{Validity of item-complete references (pre-specified). V1: share of an item's ten nearest neighbors in its first-level category (chance 0.051: the expected same-category share among random neighbors, $(n_c-1)/(N-1)$ averaged over queries; 39 categories; 3,000 queries); ratio $=$ V1 / chance, pass threshold 3. V2: per-user AUC of history similarity for held-out positives against random unseen items (items not in the user's history or held-out positives; validation views may be drawn). V2-pop: the same AUC against negatives drawn within $\pm25$ popularity ranks of each positive; Check~3 passes if its lower 95\% bound exceeds 0.55. Fully observed: per-user AUC of liked (watch ratio $\ge2$) against rejected ($<0.5$) items in KuaiRec's fully observed small matrix (1,411 users, 3,327 items; training items excluded). Caption-only: caption and cover text with topic tags, category fields, and verbatim category names removed (91.5\% of items have non-empty text). Log-popularity rows use item popularity in place of history similarity; in the V2-pop column they check the matching (0.5 $=$ matched). Positive control: item factors of a rank-64 SVD of the binary history matrix, with the same three-item history; it fails the rule when histories end at the training boundary (upper block) and passes when they end at the test start, where the references are re-tested (Supplement~S15). Intervals: 95\% bootstrap (not available for the caption-only and log-popularity V2-pop entries); -- : not computed.}
+\label{tab:validity}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Data & Reference & V1 prec. & V1 ratio & V2 AUC [95\% CI] & V2-pop AUC [95\% CI] & Fully observed AUC [95\% CI] \\
+\midrule
+KuaiRec & $R_{\mathrm{ID}}$ (MiniLM, category-ID strings) & 0.614 & 12.0 & 0.489 [0.487, 0.491] & 0.484 [0.482, 0.486] & 0.536 [0.532, 0.539] \\
+KuaiRec & $R_{\mathrm{text\text{-}ml}}$ (multilingual) & 0.584 & 11.4 & 0.468 [0.466, 0.469] & 0.464 [0.463, 0.465] & 0.472 [0.470, 0.475] \\
+KuaiRec & $R_{\mathrm{text\text{-}bge}}$ (Chinese) & 0.638 & 12.5 & 0.476 [0.475, 0.478] & 0.472 [0.471, 0.473] & 0.455 [0.453, 0.457] \\
+KuaiRec & Caption-only, ml & -- & 4.1 & -- & 0.446 & 0.483 \\
+KuaiRec & Caption-only, bge & -- & 5.4 & -- & 0.455 & 0.457 \\
+KuaiRec & Log-popularity & -- & -- & 0.452 [0.449, 0.456] & 0.503 & 0.528 [0.524, 0.531] \\
+KuaiRec & Positive control (SVD-64 of training interactions) & -- & -- & 0.500 [0.496, 0.504] & 0.520 [0.517, 0.523] & 0.491 [0.487, 0.495] \\
+\multicolumn{7}{@{}l}{\emph{KuaiRec, histories ending at the test start (training $+$ validation)}} \\
+KuaiRec & Positive control (SVD-64) & -- & -- & 0.796 [0.793, 0.798] & 0.735 [0.733, 0.738] & -- \\
+KuaiRec & $R_{\mathrm{ID}}$ & -- & -- & 0.495 [0.493, 0.498] & 0.498 [0.496, 0.499] & -- \\
+KuaiRec & $R_{\mathrm{text\text{-}ml}}$ & -- & -- & 0.468 [0.467, 0.470] & 0.479 [0.477, 0.480] & -- \\
+KuaiRec & $R_{\mathrm{text\text{-}bge}}$ & -- & -- & 0.477 [0.476, 0.478] & 0.488 [0.487, 0.490] & -- \\
+\midrule
+KuaiRand & $R_{\mathrm{ID}}$ (MiniLM, ID strings) & -- & -- & 0.511 [0.507, 0.515] & 0.516 [0.513, 0.519] & -- \\
+KuaiRand & $R_{\mathrm{tag}}$ & -- & -- & 0.544 [0.540, 0.548] & 0.546 [0.542, 0.549] & -- \\
+KuaiRand & Log-popularity & -- & -- & 0.289 [0.283, 0.295] & 0.500 & -- \\
+\bottomrule
+\end{tabular}}
+\end{table*}

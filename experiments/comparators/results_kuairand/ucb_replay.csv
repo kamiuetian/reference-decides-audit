@@ -1,0 +1,11 @@
+seed,path,mismatch_users
+101,/kaggle/input/notebooks/muhammadjamalahmed/salsarec-kuairand-candidate-ablations-r1/Thesis-code/outputs/kuairand/seed_runs/seed_101/rq23_kuairand_confirmatory_top300_qgen/m4/bandit/ucb/per_user_metrics.csv,0
+211,/kaggle/input/notebooks/muhammadjamalahmed/salsarec-kuairand-candidate-ablations-r1/Thesis-code/outputs/kuairand/seed_runs/seed_211/rq23_kuairand_confirmatory_top300_qgen/m4/bandit/ucb/per_user_metrics.csv,0
+307,/kaggle/input/notebooks/muhammadjamalahmed/salsarec-kuairand-candidate-ablations-r1/Thesis-code/outputs/kuairand/seed_runs/seed_307/rq23_kuairand_confirmatory_top300_qgen/m4/bandit/ucb/per_user_metrics.csv,0
+419,/kaggle/input/notebooks/muhammadjamalahmed/salsarec-kuairand-candidate-ablations-r1/Thesis-code/outputs/kuairand/seed_runs/seed_419/rq23_kuairand_confirmatory_top300_qgen/m4/bandit/ucb/per_user_metrics.csv,0
+523,/kaggle/input/notebooks/muhammadjamalahmed/salsarec-kuairand-candidate-ablations-r1/Thesis-code/outputs/kuairand/seed_runs/seed_523/rq23_kuairand_confirmatory_top300_qgen/m4/bandit/ucb/per_user_metrics.csv,0
+631,/kaggle/input/notebooks/muhammadjamalahmed/salsarec-kuairand-candidate-ablations-r1/Thesis-code/outputs/kuairand/seed_runs/seed_631/rq23_kuairand_confirmatory_top300_qgen/m4/bandit/ucb/per_user_metrics.csv,0
+743,/kaggle/input/notebooks/muhammadjamalahmed/salsarec-kuairand-candidate-ablations-r1/Thesis-code/outputs/kuairand/seed_runs/seed_743/rq23_kuairand_confirmatory_top300_qgen/m4/bandit/ucb/per_user_metrics.csv,0
+857,/kaggle/input/notebooks/muhammadjamalahmed/salsarec-kuairand-candidate-ablations-r1/Thesis-code/outputs/kuairand/seed_runs/seed_857/rq23_kuairand_confirmatory_top300_qgen/m4/bandit/ucb/per_user_metrics.csv,0
+967,/kaggle/input/notebooks/muhammadjamalahmed/salsarec-kuairand-candidate-ablations-r1/Thesis-code/outputs/kuairand/seed_runs/seed_967/rq23_kuairand_confirmatory_top300_qgen/m4/bandit/ucb/per_user_metrics.csv,0
+1087,/kaggle/input/notebooks/muhammadjamalahmed/salsarec-kuairand-candidate-ablations-r1/Thesis-code/outputs/kuairand/seed_runs/seed_1087/rq23_kuairand_confirmatory_top300_qgen/m4/bandit/ucb/per_user_metrics.csv,0

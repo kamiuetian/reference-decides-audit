@@ -1,0 +1,21 @@
+{
+ "dataset": "kuairec",
+ "plan_sha256": "036655e4a6caf23f79af8b223a037d7ae7836b4cfefa361aeb37995b225d118f",
+ "module_sha": {
+  "accuracy_floor.py": "ce2f1cf3025871cae8bda9afe4f5260eae1f521f7e2e837d23e282641477f1c2",
+  "positive_control_v2.py": "f0c39cdb7dda908f37c0328b73f3b8aa79f51c223afa5c4a1aa7ba0187fcadd0"
+ },
+ "seeds": [
+  101,
+  211,
+  307,
+  419,
+  523,
+  631,
+  743,
+  857,
+  967,
+  1087
+ ],
+ "n_items": 9958
+}

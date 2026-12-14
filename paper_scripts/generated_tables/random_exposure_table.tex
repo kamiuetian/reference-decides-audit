@@ -1,0 +1,24 @@
+\begin{table*}[!t]
+\centering
+\caption{Engagement validity (Check~3) on KuaiRand's random-exposure log (pre-specified; protocol \texttt{f965a77}). In the log, items are shown at random, so a reference that predicts which of them a user engages with carries relevance information free of exposure bias. A global cutoff at the first random-log timestamp separates the data: user histories, popularity, and the collaborative controls use only earlier processed interactions, so no scorer sees later interactions of other users. Pairs are random-log impressions of catalogue items (24\% of log rows; all 1{,}000 users map), labelled with the pipeline's positive label; per-user AUC averaged over users with both labels. Warm: items with pre-cutoff interactions (630 users, 8{,}512 pairs, 2{,}648 positives; primary). All: every mapped item (640 users, 8{,}854 pairs). $-$pop: paired difference from log-popularity on the same pairs. Protocol rule (pre-specified): a scorer passes if its AUC lower bound exceeds 0.5 and its difference from popularity has a lower bound above 0; a reference passes if it passes with both placebos at chance (interval containing 0.5). Under Check~3 as stated in the main text, which requires a lower bound above 0.55, neither control passes, so the test is inconclusive. On warm items $R_{\mathrm{tag}}$ exceeds its permuted placebo by $+0.024$ [$+0.004$, $+0.043$] but not its Gaussian placebo ($+0.018$ [$-0.008$, $+0.044$]; paired differences, exploratory). User bootstrap, 10,000 draws.}
+\label{tab:randexp}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccl@{}}
+\toprule
+ & \multicolumn{2}{c}{Warm items} & \multicolumn{2}{c}{All mapped items} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Scorer & AUC & $-$pop & AUC & $-$pop & Protocol rule \\
+\midrule
+SVD-64 (control) & 0.552 [0.529, 0.575] & $+0.079$ [$+0.048$, $+0.111$] & 0.550 [0.528, 0.573] & $+0.084$ [$+0.055$, $+0.115$] & passes \\
+MF (control) & 0.564 [0.541, 0.586] & $+0.091$ [$+0.062$, $+0.120$] & 0.561 [0.539, 0.583] & $+0.096$ [$+0.067$, $+0.125$] & passes \\
+Log-popularity & 0.473 [0.451, 0.494] & -- & 0.466 [0.444, 0.487] & -- &  \\
+$R_{\mathrm{ID}}$ & 0.483 [0.460, 0.506] & $+0.010$ [$-0.020$, $+0.041$] & 0.480 [0.457, 0.503] & $+0.014$ [$-0.017$, $+0.044$] & fails \\
+\quad permuted & 0.489 [0.467, 0.511] & $+0.016$ [$-0.015$, $+0.048$] & 0.489 [0.468, 0.511] & $+0.024$ [$-0.007$, $+0.055$] &  \\
+\quad Gaussian & 0.476 [0.453, 0.498] & $+0.003$ [$-0.029$, $+0.035$] & 0.475 [0.453, 0.496] & $+0.009$ [$-0.022$, $+0.039$] &  \\
+$R_{\mathrm{tag}}$ & 0.521 [0.506, 0.535] & $+0.048$ [$+0.021$, $+0.075$] & 0.523 [0.509, 0.536] & $+0.057$ [$+0.030$, $+0.083$] & passes \\
+\quad permuted & 0.497 [0.484, 0.511] & $+0.024$ [$-0.002$, $+0.050$] & 0.494 [0.481, 0.508] & $+0.029$ [$+0.004$, $+0.054$] &  \\
+\quad Gaussian & 0.503 [0.481, 0.525] & $+0.030$ [$-0.002$, $+0.062$] & 0.503 [0.481, 0.524] & $+0.038$ [$+0.006$, $+0.068$] &  \\
+\bottomrule
+\end{tabular}
+\end{table*}

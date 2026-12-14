@@ -1,0 +1,6 @@
+omegaconf>=2.3.0
+numpy>=1.24
+pandas>=2.0
+tqdm>=4.66
+pytest>=8.0
+implicit>=0.7

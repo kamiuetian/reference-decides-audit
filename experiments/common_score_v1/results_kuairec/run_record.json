@@ -1,0 +1,94 @@
+{
+ "dataset": "kuairec",
+ "plan_sha256": "81c69a91b91bb9fdd76ef6766a11d3bff355cf967e676fa46830f979f832048f",
+ "module_sha": {
+  "gate_variants.py": "b4d367ccc315220eabce205c98ebe4fd86b56fe3e1c8786e719cc90e85a1ded0",
+  "dense_reference.py": "d4a083b86097aa13dc565eadc2538333ca3329af6cd11bcb855ea552751277d6",
+  "common_score.py": "6e3770b1716627adebba40dc59672f4a26e59cea32683a79eae3464f2967bc80"
+ },
+ "seeds": [
+  101,
+  211,
+  307,
+  419,
+  523,
+  631,
+  743,
+  857,
+  967,
+  1087
+ ],
+ "n_draws": 10000,
+ "log": [
+  {
+   "seed": 101,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 0.7,
+   "G-acc_alpha": 0.65,
+   "seconds": 298.4854724407196
+  },
+  {
+   "seed": 211,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 0.7,
+   "G-acc_alpha": 0.65,
+   "seconds": 295.956045627594
+  },
+  {
+   "seed": 307,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 0.7,
+   "G-acc_alpha": 0.65,
+   "seconds": 299.73636651039124
+  },
+  {
+   "seed": 419,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 0.7,
+   "G-acc_alpha": 0.65,
+   "seconds": 297.3945028781891
+  },
+  {
+   "seed": 523,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 0.7,
+   "G-acc_alpha": 0.65,
+   "seconds": 294.15033173561096
+  },
+  {
+   "seed": 631,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 0.7,
+   "G-acc_alpha": 0.65,
+   "seconds": 301.79083704948425
+  },
+  {
+   "seed": 743,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 0.7,
+   "G-acc_alpha": 0.65,
+   "seconds": 308.99720001220703
+  },
+  {
+   "seed": 857,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 0.7,
+   "G-acc_alpha": 0.65,
+   "seconds": 312.2353992462158
+  },
+  {
+   "seed": 967,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 0.7,
+   "G-acc_alpha": 0.65,
+   "seconds": 307.6876254081726
+  },
+  {
+   "seed": 1087,
+   "selected_alpha_max_dense": 1.0,
+   "G-conf_alpha": 0.7,
+   "G-acc_alpha": 0.65,
+   "seconds": 301.24048924446106
+  }
+ ]
+}

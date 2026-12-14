@@ -1,0 +1,987 @@
+{
+ "dataset": "kuairand",
+ "rid": {
+  "state": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "pipeline": -0.004058845641533901,
+    "teststart": -0.0037311097863969,
+    "teststart_ci": [
+     -0.0142372508281742,
+     0.0080345644607754
+    ],
+    "verdict": "state-dependent"
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_q",
+    "pipeline": -0.015011867037906336,
+    "teststart": -0.0188430716764195,
+    "teststart_ci": [
+     -0.0259758773735739,
+     -0.0128209021382394
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "pipeline": -0.009220673600948633,
+    "teststart": -0.0097283283512848,
+    "teststart_ci": [
+     -0.0143843221961337,
+     -0.0043393207938244
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "pipeline": -0.016024444444444445,
+    "teststart": -0.0162222222222222,
+    "teststart_ci": [
+     -0.0213755555555555,
+     -0.0109043333333333
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "pipeline": -0.05672099033173599,
+    "teststart": -0.0560865717254262,
+    "teststart_ci": [
+     -0.0828845930807503,
+     -0.0285425068698637
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_q",
+    "pipeline": 0.0040391075613483785,
+    "teststart": -0.0018866569203863,
+    "teststart_ci": [
+     -0.0103786046064997,
+     0.0070427405544448
+    ],
+    "verdict": "state-dependent"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "pipeline": -0.04529215447488767,
+    "teststart": -0.0440028160439753,
+    "teststart_ci": [
+     -0.0609368746575433,
+     -0.0268817411164927
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "pipeline": -0.019793333333333333,
+    "teststart": -0.0185022222222222,
+    "teststart_ci": [
+     -0.0245867222222222,
+     -0.0129577777777777
+    ],
+    "verdict": "state-robust"
+   }
+  ],
+  "teststart": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "effect": -0.00373,
+    "ci_low": -0.01424,
+    "ci_high": 0.00803,
+    "holm_tail": 1.0
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_q",
+    "effect": -0.01884,
+    "ci_low": -0.02598,
+    "ci_high": -0.01282,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "effect": -0.00973,
+    "ci_low": -0.01438,
+    "ci_high": -0.00434,
+    "holm_tail": 0.008
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "effect": -0.01622,
+    "ci_low": -0.02138,
+    "ci_high": -0.0109,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "ndcg@10",
+    "effect": 0.00014,
+    "ci_low": -0.00105,
+    "ci_high": 0.00131,
+    "holm_tail": 1.0
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "effect": -0.05609,
+    "ci_low": -0.08288,
+    "ci_high": -0.02854,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_q",
+    "effect": -0.00189,
+    "ci_low": -0.01038,
+    "ci_high": 0.00704,
+    "holm_tail": 1.0
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "effect": -0.044,
+    "ci_low": -0.06094,
+    "ci_high": -0.02688,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "effect": -0.0185,
+    "ci_low": -0.02459,
+    "ci_high": -0.01296,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "ndcg@10",
+    "effect": 0.00041,
+    "ci_low": -0.00068,
+    "ci_high": 0.00161,
+    "holm_tail": 1.0
+   }
+  ],
+  "pipeline": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "effect": -0.00406,
+    "ci_low": -0.01468,
+    "ci_high": 0.00778
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_q",
+    "effect": -0.01501,
+    "ci_low": -0.02175,
+    "ci_high": -0.0092
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "effect": -0.00922,
+    "ci_low": -0.0139,
+    "ci_high": -0.00377
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "effect": -0.01602,
+    "ci_low": -0.02137,
+    "ci_high": -0.01028
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "ndcg@10",
+    "effect": -0.00017,
+    "ci_low": -0.00145,
+    "ci_high": 0.00103
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "effect": -0.05672,
+    "ci_low": -0.08318,
+    "ci_high": -0.02952
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_q",
+    "effect": 0.00404,
+    "ci_low": -0.0057,
+    "ci_high": 0.01438
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "effect": -0.04529,
+    "ci_low": -0.06293,
+    "ci_high": -0.02722
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "effect": -0.01979,
+    "ci_low": -0.0257,
+    "ci_high": -0.01443
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "ndcg@10",
+    "effect": 0.0001,
+    "ci_low": -0.00096,
+    "ci_high": 0.00122
+   }
+  ]
+ },
+ "tags": {
+  "state": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "pipeline": -0.03281334491787107,
+    "teststart": -0.0351289181612517,
+    "teststart_ci": [
+     -0.0380276156603428,
+     -0.0323601616793322
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_q",
+    "pipeline": 0.07393805643712702,
+    "teststart": 0.0736279693541037,
+    "teststart_ci": [
+     0.0642301908706655,
+     0.0834026944257379
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "pipeline": -0.01372023188676729,
+    "teststart": -0.0171834963948868,
+    "teststart_ci": [
+     -0.0208892096526677,
+     -0.0135239825923282
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "pipeline": -0.06297203048348798,
+    "teststart": -0.0626645560061295,
+    "teststart_ci": [
+     -0.0708233124830915,
+     -0.0549053155639836
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "pipeline": -0.06865713558761306,
+    "teststart": -0.0687395056890014,
+    "teststart_ci": [
+     -0.098661033555851,
+     -0.0510670643584515
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_q",
+    "pipeline": -0.018381082588885916,
+    "teststart": -0.0173170428708682,
+    "teststart_ci": [
+     -0.0339010623046977,
+     0.0013624454799406
+    ],
+    "verdict": "state-dependent"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "pipeline": -0.061919492791006156,
+    "teststart": -0.0640385683495694,
+    "teststart_ci": [
+     -0.0878819449576215,
+     -0.0493979039078384
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "pipeline": -0.0677582643102035,
+    "teststart": -0.0688838457429164,
+    "teststart_ci": [
+     -0.0821739830074887,
+     -0.0575289330650268
+    ],
+    "verdict": "state-robust"
+   }
+  ],
+  "teststart": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "effect": -0.03513,
+    "ci_low": -0.03803,
+    "ci_high": -0.03236,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_q",
+    "effect": 0.07363,
+    "ci_low": 0.06423,
+    "ci_high": 0.0834,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "effect": -0.01718,
+    "ci_low": -0.02089,
+    "ci_high": -0.01352,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "effect": -0.06266,
+    "ci_low": -0.07082,
+    "ci_high": -0.05491,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "ndcg@10",
+    "effect": 0.00172,
+    "ci_low": 0.00033,
+    "ci_high": 0.00312,
+    "holm_tail": 0.0444
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "effect": -0.06874,
+    "ci_low": -0.09866,
+    "ci_high": -0.05107,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_q",
+    "effect": -0.01732,
+    "ci_low": -0.0339,
+    "ci_high": 0.00136,
+    "holm_tail": 0.13799
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "effect": -0.06404,
+    "ci_low": -0.08788,
+    "ci_high": -0.0494,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "effect": -0.06888,
+    "ci_low": -0.08217,
+    "ci_high": -0.05753,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "ndcg@10",
+    "effect": 0.00093,
+    "ci_low": -0.00035,
+    "ci_high": 0.00227,
+    "holm_tail": 0.16378
+   }
+  ],
+  "pipeline": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "effect": -0.03281,
+    "ci_low": -0.03571,
+    "ci_high": -0.03004
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_q",
+    "effect": 0.07394,
+    "ci_low": 0.0641,
+    "ci_high": 0.08405
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "effect": -0.01372,
+    "ci_low": -0.01741,
+    "ci_high": -0.01001
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "effect": -0.06297,
+    "ci_low": -0.07116,
+    "ci_high": -0.0548
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "ndcg@10",
+    "effect": 0.0013,
+    "ci_low": 0.00011,
+    "ci_high": 0.00249
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "effect": -0.06866,
+    "ci_low": -0.0992,
+    "ci_high": -0.05053
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_q",
+    "effect": -0.01838,
+    "ci_low": -0.03484,
+    "ci_high": 0.00015
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "effect": -0.06192,
+    "ci_low": -0.08615,
+    "ci_high": -0.04721
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "effect": -0.06776,
+    "ci_low": -0.08111,
+    "ci_high": -0.05595
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "ndcg@10",
+    "effect": 0.00051,
+    "ci_low": -0.00072,
+    "ci_high": 0.00176
+   }
+  ]
+ },
+ "perm": {
+  "state": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "pipeline": 0.015660395057881128,
+    "teststart": 0.0190871104083957,
+    "teststart_ci": [
+     0.0052539149124847,
+     0.0322677333894057
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_q",
+    "pipeline": -0.011178028956127559,
+    "teststart": -0.010150208455271,
+    "teststart_ci": [
+     -0.0161647550473479,
+     -0.0042065194084908
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "pipeline": 0.0038689989421302946,
+    "teststart": 0.0065747460986719,
+    "teststart_ci": [
+     -0.0030309968669453,
+     0.0171108240233383
+    ],
+    "verdict": "state-dependent"
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "pipeline": -0.028815555555555556,
+    "teststart": -0.0283355555555555,
+    "teststart_ci": [
+     -0.0365246111111111,
+     -0.020302
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "pipeline": -0.03148787055354108,
+    "teststart": -0.0292436458661797,
+    "teststart_ci": [
+     -0.0522226731883711,
+     -0.008931237932274
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_q",
+    "pipeline": 0.006498842281971594,
+    "teststart": 0.005705169160238,
+    "teststart_ci": [
+     -0.0025955607939543,
+     0.0137728647950834
+    ],
+    "verdict": "state-dependent"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "pipeline": -0.019709777350583674,
+    "teststart": -0.0193050482911826,
+    "teststart_ci": [
+     -0.0352400181728508,
+     -0.0046025979760877
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "pipeline": -0.02558888888888889,
+    "teststart": -0.0272577777777777,
+    "teststart_ci": [
+     -0.0330425,
+     -0.0215487777777777
+    ],
+    "verdict": "state-robust"
+   }
+  ],
+  "teststart": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "effect": 0.01909,
+    "ci_low": 0.00525,
+    "ci_high": 0.03227,
+    "holm_tail": 0.0396
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_q",
+    "effect": -0.01015,
+    "ci_low": -0.01616,
+    "ci_high": -0.00421,
+    "holm_tail": 0.0096
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "effect": 0.00657,
+    "ci_low": -0.00303,
+    "ci_high": 0.01711,
+    "holm_tail": 0.63114
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "effect": -0.02834,
+    "ci_low": -0.03652,
+    "ci_high": -0.0203,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "ndcg@10",
+    "effect": -0.0004,
+    "ci_low": -0.00191,
+    "ci_high": 0.00112,
+    "holm_tail": 0.63114
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "effect": -0.02924,
+    "ci_low": -0.05222,
+    "ci_high": -0.00893,
+    "holm_tail": 0.021
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_q",
+    "effect": 0.00571,
+    "ci_low": -0.0026,
+    "ci_high": 0.01377,
+    "holm_tail": 0.63114
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "effect": -0.01931,
+    "ci_low": -0.03524,
+    "ci_high": -0.0046,
+    "holm_tail": 0.047
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "effect": -0.02726,
+    "ci_low": -0.03304,
+    "ci_high": -0.02155,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "ndcg@10",
+    "effect": -0.00065,
+    "ci_low": -0.00158,
+    "ci_high": 0.00027,
+    "holm_tail": 0.63114
+   }
+  ],
+  "pipeline": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "effect": 0.01566,
+    "ci_low": 0.00245,
+    "ci_high": 0.02852
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_q",
+    "effect": -0.01118,
+    "ci_low": -0.01743,
+    "ci_high": -0.00518
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "effect": 0.00387,
+    "ci_low": -0.00522,
+    "ci_high": 0.01434
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "effect": -0.02882,
+    "ci_low": -0.03661,
+    "ci_high": -0.02136
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "ndcg@10",
+    "effect": -0.00036,
+    "ci_low": -0.0019,
+    "ci_high": 0.00118
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "effect": -0.03149,
+    "ci_low": -0.05421,
+    "ci_high": -0.01123
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_q",
+    "effect": 0.0065,
+    "ci_low": -0.00131,
+    "ci_high": 0.01402
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "effect": -0.01971,
+    "ci_low": -0.03625,
+    "ci_high": -0.00422
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "effect": -0.02559,
+    "ci_low": -0.03092,
+    "ci_high": -0.02034
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "ndcg@10",
+    "effect": -0.00062,
+    "ci_low": -0.00158,
+    "ci_high": 0.00033
+   }
+  ]
+ },
+ "gauss": {
+  "state": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "pipeline": -0.022795709722323743,
+    "teststart": -0.0155572676935471,
+    "teststart_ci": [
+     -0.0215473582770987,
+     -0.0090654677084568
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_q",
+    "pipeline": 0.03932760040515373,
+    "teststart": 0.0351568299841572,
+    "teststart_ci": [
+     0.0268080817848328,
+     0.0431869113435096
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "pipeline": -0.0195977107423765,
+    "teststart": -0.0095146012954956,
+    "teststart_ci": [
+     -0.0156121172831376,
+     -0.003119282358034
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "pipeline": -0.049251111111111114,
+    "teststart": -0.03988,
+    "teststart_ci": [
+     -0.0478492222222222,
+     -0.0318888333333333
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "pipeline": -0.048004468332346506,
+    "teststart": -0.0459542330917789,
+    "teststart_ci": [
+     -0.0566199042830827,
+     -0.0345948282834951
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_q",
+    "pipeline": 0.0005176638647319542,
+    "teststart": 0.0014207213442926,
+    "teststart_ci": [
+     -0.0150721642257049,
+     0.0195263411353398
+    ],
+    "verdict": "state-dependent"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "pipeline": -0.03858979382650571,
+    "teststart": -0.038622903325307,
+    "teststart_ci": [
+     -0.0473881006988414,
+     -0.0291312160639813
+    ],
+    "verdict": "state-robust"
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "pipeline": -0.04315555555555556,
+    "teststart": -0.0378533333333333,
+    "teststart_ci": [
+     -0.0444847777777777,
+     -0.0312599444444444
+    ],
+    "verdict": "state-robust"
+   }
+  ],
+  "teststart": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "effect": -0.01556,
+    "ci_low": -0.02155,
+    "ci_high": -0.00907,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_q",
+    "effect": 0.03516,
+    "ci_low": 0.02681,
+    "ci_high": 0.04319,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "effect": -0.00951,
+    "ci_low": -0.01561,
+    "ci_high": -0.00312,
+    "holm_tail": 0.0208
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "effect": -0.03988,
+    "ci_low": -0.04785,
+    "ci_high": -0.03189,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "ndcg@10",
+    "effect": -0.00025,
+    "ci_low": -0.002,
+    "ci_high": 0.00151,
+    "holm_tail": 1.0
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "effect": -0.04595,
+    "ci_low": -0.05662,
+    "ci_high": -0.03459,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_q",
+    "effect": 0.00142,
+    "ci_low": -0.01507,
+    "ci_high": 0.01953,
+    "holm_tail": 1.0
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "effect": -0.03862,
+    "ci_low": -0.04739,
+    "ci_high": -0.02913,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "effect": -0.03785,
+    "ci_low": -0.04448,
+    "ci_high": -0.03126,
+    "holm_tail": 0.002
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "ndcg@10",
+    "effect": -0.00038,
+    "ci_low": -0.00147,
+    "ci_high": 0.00074,
+    "holm_tail": 1.0
+   }
+  ],
+  "pipeline": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "effect": -0.0228,
+    "ci_low": -0.02895,
+    "ci_high": -0.01651
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_q",
+    "effect": 0.03933,
+    "ci_low": 0.03028,
+    "ci_high": 0.04764
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "effect": -0.0196,
+    "ci_low": -0.0256,
+    "ci_high": -0.0134
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "effect": -0.04925,
+    "ci_low": -0.05785,
+    "ci_high": -0.04114
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "ndcg@10",
+    "effect": -0.00012,
+    "ci_low": -0.0019,
+    "ci_high": 0.00165
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "effect": -0.048,
+    "ci_low": -0.05797,
+    "ci_high": -0.03761
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_q",
+    "effect": 0.00052,
+    "ci_low": -0.0166,
+    "ci_high": 0.01961
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "effect": -0.03859,
+    "ci_low": -0.04733,
+    "ci_high": -0.02947
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "effect": -0.04316,
+    "ci_low": -0.04978,
+    "ci_high": -0.03681
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "ndcg@10",
+    "effect": -0.00026,
+    "ci_low": -0.0014,
+    "ci_high": 0.00092
+   }
+  ]
+ }
+}

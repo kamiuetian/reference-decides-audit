@@ -1,0 +1,30 @@
+\begin{table}[!t]
+\centering
+\caption{Arms and measures. Each name is used identically in the text, tables, figures, and the supplement; ``the gate'' (lower case) denotes the selection rule of Eq.~\eqref{eq:gate}, and ``Gate'' its run with reference $R_{\mathrm{ID}}$. Arms used only in the supplement are defined in Supplement~S2.}
+\label{tab:glossary}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.75cm}>{\raggedright\arraybackslash}p{6.45cm}@{}}
+\toprule
+Name & Definition \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{Arms}} \\
+BC & Behavior-cloning policy; each user's BC list is the per-user anchor \\
+EV & Ungated engagement-value ranker: the fused score with the user-level engagement-value model (IQL-style) \\
+Prior-only & EV with learned values replaced by the empirical prior \\
+Gate & Per-user gate of Eq.~\eqref{eq:gate} with reference $R_{\mathrm{ID}}$ and validation-selected $\alpha_{\max}$ \\
+Gate-ANN, Gate-text, Gate-tag & The same gate run and tuned with $R_{\mathrm{ANN}}$, $R_{\mathrm{text\text{-}bge}}$ (Supplement~S4), or $R_{\mathrm{tag}}$ (Supplement~S9) \\
+Gate-perm, Gate-gauss & The gate rerun, with $\alpha_{\max}$ re-selected, under the placebo references $R_{\mathrm{perm}}$, $R_{\mathrm{gauss}}$; Gate-placebo denotes either \\
+G-conf & One global weight $\alpha$ for all users: the largest whose mean validation Conf does not exceed BC's \\
+G-acc & One global weight: validation NDCG@10 closest to the Gate's \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{Measures (Section~\ref{sec:problem})}} \\
+Conf & List conflict with the policy's own scores (Definition~\ref{def:conflict}); the Gate's criterion \\
+$C_q$, $C_b$ & Shared-score measures: Conf with every policy scored by the same learned score $q$ or BC score $b$ \\
+$R_\tau$ & Rank disagreement between list order and reference \\
+Close & Semantic closeness: mean reference score of the list (not a conflict measure) \\
+Violation & Share of user--seed pairs whose list exceeds the user's own BC list on the stated measure \\
+\bottomrule
+\end{tabular}
+\end{table}

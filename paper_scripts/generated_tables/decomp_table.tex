@@ -1,0 +1,21 @@
+\begin{table*}[!t]
+\centering
+\caption{Where the Gate's advantage comes from (KuaiRec). Decomposition of the Gate's Conf advantage over a global weight G, $\Delta=\text{Gate}-G=-A-(C-B)$, with $A=\mathrm{E}[(\conf(G)-\conf(\mathrm{BC}))^{+}]$ the excess above each user's BC level that per-user selection removes, $B=\mathrm{E}[(\conf(\mathrm{BC})-\conf(G))^{+}]$ the global weight's slack below BC, and $C=\mathrm{E}[\conf(\mathrm{BC})-\conf(\text{Gate})]$ the Gate's slack below BC; expectations over user--seed pairs, each reference scored on itself. Share: $A/|\Delta|$. 95\% intervals: shared seed-and-user bootstrap, 10,000 draws ($C-B$: point estimate only). n/a: share undefined because $\Delta$'s interval includes zero or $\Delta>0$. The $\Delta$ intervals come from this decomposition's own bootstrap run and can differ in the last digit from the main text's control and placebo tables.}
+\label{tab:decomp}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Contrast & Reference & $\Delta$ [95\% CI] & $A$ [95\% CI] & $C-B$ & Share $A/|\Delta|$ [95\% CI] \\
+\midrule
+Gate $-$ G-acc & $R_{\mathrm{ID}}$ & $-$0.0593 [$-$0.0616, $-$0.0571] & 0.0444 [0.0428, 0.0461] & 0.0149 & 0.75 [0.73, 0.77] \\
+Gate $-$ G-acc & Permuted & $-$0.0587 [$-$0.0607, $-$0.0566] & 0.0427 [0.0412, 0.0442] & 0.0160 & 0.73 [0.71, 0.74] \\
+Gate $-$ G-acc & Gaussian & $-$0.0566 [$-$0.0585, $-$0.0548] & 0.0400 [0.0386, 0.0414] & 0.0166 & 0.71 [0.69, 0.72] \\
+\midrule
+Gate $-$ G-conf & $R_{\mathrm{ID}}$ & $-$0.0624 [$-$0.0647, $-$0.0601] & 0.0474 [0.0457, 0.0491] & 0.0150 & 0.76 [0.74, 0.78] \\
+Gate $-$ G-conf & Permuted & $-$0.0604 [$-$0.0623, $-$0.0587] & 0.0468 [0.0453, 0.0484] & 0.0136 & 0.78 [0.77, 0.78] \\
+Gate $-$ G-conf & Gaussian & $-$0.0543 [$-$0.0559, $-$0.0526] & 0.0422 [0.0408, 0.0437] & 0.0120 & 0.78 [0.77, 0.79] \\
+\bottomrule
+\end{tabular}}
+\end{table*}

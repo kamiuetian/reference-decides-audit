@@ -1,0 +1,24 @@
+\begin{table*}[!t]
+\centering
+\caption{Held-out outcomes (KuaiRec, ten seeds; pre-specified). Lists chosen by the Gate (reference $R_{\mathrm{ID}}$), the accuracy-matched global weight (G-acc), and the gates run on the permuted and Gaussian placebo references (Gate-perm, Gate-gauss) are scored on outcomes no arm selects on. Upper block: Gate minus comparator with 95\% shared-user bootstrap intervals (10,000 draws) and Holm-adjusted $p$ over the ten primary contrasts (these nine and the KuaiRand $R_{\mathrm{tag}}$ contrast). Strict NDCG and liked share: higher is better; $R_\tau$: lower is better. Lower block (secondary, unadjusted intervals): other measures under the held-out caption references. NDCG@10 guard: Gate $-$ G-acc $+$0.0012 (lower bound $-$0.0002, limit $-$0.0006).}
+\label{tab:heldout}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Contrast & K1: strict NDCG@10 & K2: liked share (small matrix) & K3: $R_\tau$, bge captions \\
+\midrule
+Gate $-$ G-acc & $+$0.0002 [$-$0.0002, $+$0.0005]; 1.000 & $+$0.015 [$+$0.010, $+$0.021]; 0.002 & $-$0.015 [$-$0.018, $-$0.012]; 0.002 \\
+Gate $-$ Gate-perm & $+$0.0002 [$-$0.0002, $+$0.0006]; 1.000 & $+$0.003 [$-$0.002, $+$0.008]; 1.000 & $-$0.004 [$-$0.007, $-$0.002]; 0.011 \\
+Gate $-$ Gate-gauss & $+$0.0003 [$-$0.0001, $+$0.0007]; 0.964 & $+$0.003 [$-$0.002, $+$0.008]; 1.000 & $-$0.004 [$-$0.007, $-$0.001]; 0.015 \\
+\midrule
+Pre-specified verdict & not supported & not supported & supported \\
+\midrule
+ & Conf, bge captions & $C_b$, bge captions & $R_\tau$, multilingual captions \\
+\midrule
+Gate $-$ G-acc & $-$0.013 [$-$0.015, $-$0.011] & $+$0.004 [$+$0.002, $+$0.006] & $-$0.007 [$-$0.010, $-$0.004] \\
+Gate $-$ Gate-perm & $-$0.006 [$-$0.007, $-$0.004] & $-$0.004 [$-$0.005, $-$0.002] & $-$0.004 [$-$0.006, $-$0.001] \\
+Gate $-$ Gate-gauss & $-$0.004 [$-$0.006, $-$0.002] & $-$0.005 [$-$0.007, $-$0.003] & $-$0.002 [$-$0.005, $+$0.000] \\
+\bottomrule
+\end{tabular}
+\end{table*}

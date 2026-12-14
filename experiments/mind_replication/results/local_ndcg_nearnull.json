@@ -1,0 +1,111 @@
+{
+ "ndcg": {
+  "BC": {
+   "effect": 0.11217485386863998,
+   "ci_low": 0.10880762217252554,
+   "ci_high": 0.11551795435593427,
+   "n_users": 13851
+  },
+  "EV": {
+   "effect": 0.14924420053202367,
+   "ci_low": 0.14559394775797602,
+   "ci_high": 0.15289408949579444,
+   "n_users": 13851
+  },
+  "Gate": {
+   "effect": 0.14273023718647238,
+   "ci_low": 0.1391937057566767,
+   "ci_high": 0.1464970421429156,
+   "n_users": 13851
+  },
+  "G-conf": {
+   "effect": 0.14924420053202367,
+   "ci_low": 0.14561632404327604,
+   "ci_high": 0.15305818439361107,
+   "n_users": 13851
+  },
+  "G-acc": {
+   "effect": 0.14720711762503538,
+   "ci_low": 0.14350417241327343,
+   "ci_high": 0.15091248023745935,
+   "n_users": 13851
+  }
+ },
+ "near_null": {
+  "cells": {
+   "own/perm": {
+    "real": -0.04067153836130521,
+    "diff": {
+     "effect": -0.0037613478753541455,
+     "ci_low": -0.006204388155117222,
+     "ci_high": -0.001248423363397473,
+     "n_users": 13851
+    },
+    "significant": true,
+    "magnitude_rule": "near-null"
+   },
+   "own/gauss": {
+    "real": -0.04067153836130521,
+    "diff": {
+     "effect": 0.0035811399266784394,
+     "ci_low": 0.0011350339430246615,
+     "ci_high": 0.006266094780867978,
+     "n_users": 13851
+    },
+    "significant": true,
+    "magnitude_rule": "near-null"
+   },
+   "c_b/perm": {
+    "real": 0.06279456952949282,
+    "diff": {
+     "effect": 0.01142495472031367,
+     "ci_low": 0.008990919732281463,
+     "ci_high": 0.014028677033378623,
+     "n_users": 13851
+    },
+    "significant": true,
+    "magnitude_rule": "near-null"
+   },
+   "c_b/gauss": {
+    "real": 0.06279456952949282,
+    "diff": {
+     "effect": 0.004710023563307918,
+     "ci_low": 0.002072620909378108,
+     "ci_high": 0.007453771673433168,
+     "n_users": 13851
+    },
+    "significant": true,
+    "magnitude_rule": "near-null"
+   },
+   "r_tau/perm": {
+    "real": -0.006498470048514576,
+    "diff": {
+     "effect": -0.017520591729794435,
+     "ci_low": -0.02148752834239743,
+     "ci_high": -0.013612587822118428,
+     "n_users": 13851
+    },
+    "significant": true,
+    "magnitude_rule": "informative"
+   },
+   "r_tau/gauss": {
+    "real": -0.006498470048514576,
+    "diff": {
+     "effect": -0.011514261062909776,
+     "ci_low": -0.015649883548988306,
+     "ci_high": -0.007599006725267165,
+     "n_users": 13851
+    },
+    "significant": true,
+    "magnitude_rule": "informative"
+   }
+  },
+  "significance_rule": "informative"
+ },
+ "warm_text_minus_cat": {
+  "effect": 0.013583758446742453,
+  "ci_low": 0.0022650524701327375,
+  "ci_high": 0.024395730746397778,
+  "n_users": 3240
+ }
+}

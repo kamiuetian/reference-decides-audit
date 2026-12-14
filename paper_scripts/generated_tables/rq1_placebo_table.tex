@@ -1,0 +1,29 @@
+\begin{table*}[!t]
+\centering
+\caption{Placebo null for RQ1 (exploratory; rule fixed before computing). EV $-$ BC under the real reference and under the permuted and Gaussian placebo references, scored on each run's own reference, and the real-minus-placebo differences. EV is the $\alpha=1$ endpoint of each run's mixture grid (KuaiRec $R_{\mathrm{ID}}$ Conf $+0.0130$, against $+0.0132$ for the replayed EV lists of the main text's RQ1 table). The placebos permute or replace the $R_{\mathrm{ID}}$ embeddings; for $R_{\mathrm{tag}}$ they serve as generic random references. Shared seed-and-user bootstrap, 10,000 draws, with the same multiplicities for every run. Near-null rule (Check~4, as in the main text): a reference is near-null for a contrast unless, on at least two of the three measures, the real-minus-placebo difference excludes zero and is at least a quarter of the real effect for both placebos; the significance-only version used when this study was planned gives the same verdicts here (S16).}
+\label{tab:rq1placebo}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Data & Reference / difference & Conf & $C_b$ & $R_\tau$ \\
+\midrule
+KuaiRec & $R_{\mathrm{ID}}$ & $+0.0130$ [$+0.0097$, $+0.0161$] & $+0.0338$ [$+0.0301$, $+0.0374$] & $+0.0327$ [$+0.0284$, $+0.0368$] \\
+ & Permuted & $-0.0020$ [$-0.0048$, $+0.0007$] & $-0.0192$ [$-0.0221$, $-0.0165$] & $+0.0241$ [$+0.0202$, $+0.0281$] \\
+ & Gaussian & $-0.0088$ [$-0.0115$, $-0.0062$] & $-0.0138$ [$-0.0164$, $-0.0112$] & $+0.0013$ [$-0.0026$, $+0.0053$] \\
+\cmidrule(l){2-5}
+ & $R_{\mathrm{ID}}-$ permuted & $+0.0150$ [$+0.0109$, $+0.0190$] & $+0.0531$ [$+0.0490$, $+0.0571$] & $+0.0084$ [$+0.0028$, $+0.0141$] \\
+ & $R_{\mathrm{ID}}-$ Gaussian & $+0.0218$ [$+0.0179$, $+0.0258$] & $+0.0476$ [$+0.0435$, $+0.0517$] & $+0.0313$ [$+0.0255$, $+0.0370$] \\
+\midrule
+KuaiRand & $R_{\mathrm{ID}}$ & $-0.1096$ [$-0.1174$, $-0.1019$] & $-0.0868$ [$-0.0945$, $-0.0790$] & $-0.0576$ [$-0.0682$, $-0.0470$] \\
+ & $R_{\mathrm{tag}}$ & $+0.1634$ [$+0.1550$, $+0.1719$] & $+0.1468$ [$+0.1375$, $+0.1561$] & $+0.0527$ [$+0.0393$, $+0.0661$] \\
+ & Permuted & $-0.1134$ [$-0.1207$, $-0.1060$] & $-0.0954$ [$-0.1026$, $-0.0880$] & $-0.0145$ [$-0.0239$, $-0.0053$] \\
+ & Gaussian & $-0.0536$ [$-0.0611$, $-0.0463$] & $-0.0509$ [$-0.0584$, $-0.0435$] & $+0.0079$ [$-0.0027$, $+0.0184$] \\
+\cmidrule(l){2-5}
+ & $R_{\mathrm{ID}}-$ permuted & $+0.0037$ [$-0.0057$, $+0.0134$] & $+0.0086$ [$-0.0009$, $+0.0183$] & $-0.0430$ [$-0.0572$, $-0.0291$] \\
+ & $R_{\mathrm{ID}}-$ Gaussian & $-0.0560$ [$-0.0661$, $-0.0458$] & $-0.0359$ [$-0.0459$, $-0.0257$] & $-0.0654$ [$-0.0805$, $-0.0505$] \\
+ & $R_{\mathrm{tag}}-$ permuted & $+0.2768$ [$+0.2643$, $+0.2889$] & $+0.2421$ [$+0.2292$, $+0.2548$] & $+0.0675$ [$+0.0505$, $+0.0846$] \\
+ & $R_{\mathrm{tag}}-$ Gaussian & $+0.2170$ [$+0.2053$, $+0.2287$] & $+0.1977$ [$+0.1853$, $+0.2101$] & $+0.0441$ [$+0.0258$, $+0.0627$] \\
+\bottomrule
+\end{tabular}
+\end{table*}

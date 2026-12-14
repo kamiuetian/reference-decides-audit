@@ -1,0 +1,29 @@
+\begin{table*}[t]
+\centering
+\caption{Conflict contrasts of the engagement-value ranker (EV) under each semantic reference: ten-seed paired mean differences, Conf with 95\% shared-user bootstrap intervals. Conf, $C_b$, $R_\tau$: conflict measures (lower is more consistent); Close: semantic closeness (not a conflict measure); n.s.: interval includes zero. Further references, history states, and attribution lists: Supplement~S16. KuaiRand $R_{\mathrm{ID}}$ is near-null (Check~4). $^{\dagger}\alpha=1$ grid endpoint; $^{\ddagger}$Holm-adjusted interval excludes zero; $^{\S}p_{\mathrm{Holm}}=0.03$. Holm families, bases, and replay details: Supplement~S1.}
+\label{tab:rq1}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lcccc@{\hspace{10pt}}cccc@{}}
+\toprule
+ & \multicolumn{4}{c}{KuaiRec} & \multicolumn{4}{c}{KuaiRand} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-9}
+Contrast & Conf [95\% CI] & $C_b$ & $R_\tau$ & Close & Conf [95\% CI] & $C_b$ & $R_\tau$ & Close \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Retrieval-derived reference $R_{\mathrm{ANN}}$ (zero for non-retrieved items)}} \\
+EV $-$ BC & $+0.1155$ [$+0.1110$, $+0.1202$] & -- & -- & -- & $+0.2287$ [$+0.2214$, $+0.2360$] & -- & -- & -- \\
+Gate-ANN $-$ BC & $-0.0343$ [$-0.0353$, $-0.0332$] & -- & -- & -- & $-0.0157$ [$-0.0175$, $-0.0140$] & -- & -- & -- \\
+Gate-ANN $-$ EV & $-0.1498$ [$-0.1542$, $-0.1455$] & -- & -- & -- & $-0.2444$ [$-0.2512$, $-0.2377$] & -- & -- & -- \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Item-complete reference $R_{\mathrm{ID}}$ (pre-specified primary; near-null on KuaiRand)}} \\
+EV $-$ BC & $+0.0132$ [$+0.0099$, $+0.0164$] & $+0.034^{\dagger}$ & $+0.0321$ & $+0.0107$ & $-0.1096$ [$-0.1175$, $-0.1019$] & $-0.087^{\dagger}$ & $-0.0576$ & $-0.0002$ (n.s.) \\
+Gate-ANN $-$ BC & $+0.0150$ [$+0.0129$, $+0.0171$] & -- & $-0.0015$ (n.s.) & $+0.0036$ & $+0.0085$ [$+0.0044$, $+0.0127$] & -- & $-0.0231$ & $-0.0006$ \\
+Gate-ANN $-$ EV & $+0.0018$ [$-0.0010$, $+0.0047$] (n.s.) & -- & $-0.0336$ & $-0.0071$ & $+0.1182$ [$+0.1108$, $+0.1257$] & -- & $+0.0345$ & $-0.0004^{\S}$ \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Item-complete content references (exploratory): $R_{\mathrm{text\text{-}bge}}$ on KuaiRec, $R_{\mathrm{tag}}$ on KuaiRand}} \\
+EV $-$ BC & $+0.0001$ [$-0.0027$, $+0.0030$] & -- & $+0.027^{\ddagger}$ & $+0.011^{\ddagger}$ & $+0.163$ [$+0.155$, $+0.172$] & $+0.147$ & $+0.053$ & -- \\
+Gate-ANN $-$ EV & $+0.0164$ [$+0.0141$, $+0.0188$] & -- & $-0.014^{\ddagger}$ & $-0.009^{\ddagger}$ & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}}
+\end{table*}

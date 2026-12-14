@@ -1,0 +1,49 @@
+\begin{table*}[!t]
+\centering
+\caption{Placebo references (ten seeds per dataset). Upper blocks (pre-specified): the full pipeline, including validation of $\alpha_{\max}$ and both global weights, was rerun with the $R_{\mathrm{ID}}$ item embeddings randomly permuted across items (Permuted, $R_{\mathrm{perm}}$) or replaced by Gaussian noise (Gaussian, $R_{\mathrm{gauss}}$); each column measures every arm under the reference it was run on. Ratio: placebo effect divided by the real-reference effect, with a 95\% interval computed within each bootstrap draw; reported only where the real effect's interval excludes zero (n/a otherwise); the pre-specified rule also counted the n/a cell (KuaiRand Gate $-$ G-conf Conf; ratios $-3.86$ and $5.62$), and the verdicts are unchanged. The verdict uses the point ratio (Check~5): reference-agnostic when every point ratio is at least 0.75 and every placebo interval excludes zero, reference-dependent when every ratio is below 0.25 or its placebo interval includes zero, mixed otherwise; the intervals are additional information. Viol.: share of user--seed pairs whose G-conf list is more conflicted than their own BC list under that column's reference. Lower block (exploratory cross-evaluation): the lists chosen under each placebo are scored under the real reference $R_{\mathrm{ID}}$; Gate-placebo is Gate-perm or Gate-gauss, and G-acc is the weight selected under the same placebo. All differences with 95\% shared-user bootstrap intervals (10,000 draws); cross-evaluation intervals all exclude zero except where marked $\dagger$ (interval includes zero); n.s.: interval includes zero, value not reported. BC and EV accuracy replayed the archived values ($\le10^{-9}$).}
+\label{tab:placebo}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Contrast & Measure & Real $R_{\mathrm{ID}}$ & Permuted & Gaussian & Ratio P [95\% CI] & Ratio G [95\% CI] \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{KuaiRec}} \\
+Gate $-$ G-conf & Conf & $-$0.062 [$-$0.065, $-$0.060] & $-$0.060 [$-$0.062, $-$0.059] & $-$0.054 [$-$0.056, $-$0.053] & 0.97 [0.92, 1.02] & 0.87 [0.83, 0.91] \\
+Gate $-$ G-conf & $C_b$ & $-$0.037 [$-$0.039, $-$0.034] & $-$0.032 [$-$0.034, $-$0.031] & $-$0.032 [$-$0.034, $-$0.031] & 0.89 [0.81, 0.97] & 0.88 [0.81, 0.96] \\
+Gate $-$ G-conf & $R_\tau$ & $-$0.057 [$-$0.060, $-$0.054] & $-$0.059 [$-$0.061, $-$0.056] & $-$0.056 [$-$0.059, $-$0.054] & 1.02 [0.96, 1.10] & 0.98 [0.91, 1.05] \\
+Gate $-$ G-conf & NDCG@10 & $-$0.0004 [$-$0.0018, $+$0.0011] & $-$0.0046 [$-$0.0062, $-$0.0030] & $-$0.0033 [$-$0.0048, $-$0.0018] & -- & -- \\
+\midrule
+Gate $-$ G-acc & Conf & $-$0.059 [$-$0.062, $-$0.057] & $-$0.059 [$-$0.061, $-$0.057] & $-$0.057 [$-$0.058, $-$0.055] & 0.99 [0.94, 1.04] & 0.95 [0.91, 1.00] \\
+Gate $-$ G-acc & $C_b$ & $-$0.031 [$-$0.034, $-$0.029] & $-$0.022 [$-$0.025, $-$0.020] & $-$0.026 [$-$0.028, $-$0.024] & 0.72 [0.64, 0.81] & 0.85 [0.77, 0.94] \\
+Gate $-$ G-acc & $R_\tau$ & $-$0.052 [$-$0.055, $-$0.049] & $-$0.054 [$-$0.057, $-$0.051] & $-$0.057 [$-$0.060, $-$0.054] & 1.03 [0.95, 1.12] & 1.09 [1.01, 1.18] \\
+Gate $-$ G-acc & NDCG@10 & $+$0.0012 [$-$0.0002, $+$0.0027] & $+$0.0012 [$-$0.0003, $+$0.0027] & $+$0.0021 [$+$0.0006, $+$0.0036] & -- & -- \\
+\midrule
+G-conf & Viol.\ (Conf) & 47.7\% & 49.3\% & 47.0\% & -- & \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{KuaiRand}} \\
+Gate $-$ G-conf & Conf & $-$0.004 [$-$0.015, $+$0.008] & $+$0.016 [$+$0.002, $+$0.029] & $-$0.023 [$-$0.029, $-$0.017] & n/a & n/a \\
+Gate $-$ G-conf & $C_b$ & $-$0.009 [$-$0.014, $-$0.004] & $+$0.004 [$-$0.005, $+$0.014] & $-$0.020 [$-$0.026, $-$0.013] & $-$0.42 [$-$2.75, 0.50] & 2.13 [1.25, 5.00] \\
+Gate $-$ G-conf & $R_\tau$ & $-$0.016 [$-$0.021, $-$0.010] & $-$0.029 [$-$0.037, $-$0.021] & $-$0.049 [$-$0.058, $-$0.041] & 1.80 [1.20, 2.94] & 3.07 [2.18, 4.93] \\
+Gate $-$ G-conf & NDCG@10 & $-$0.0002 [$-$0.0015, $+$0.0010] & $-$0.0004 [$-$0.0019, $+$0.0012] & $-$0.0001 [$-$0.0019, $+$0.0017] & -- & -- \\
+\midrule
+Gate $-$ G-acc & Conf & $-$0.057 [$-$0.083, $-$0.030] & $-$0.031 [$-$0.054, $-$0.011] & $-$0.048 [$-$0.058, $-$0.038] & 0.56 [0.21, 1.11] & 0.85 [0.51, 1.74] \\
+Gate $-$ G-acc & $C_b$ & $-$0.045 [$-$0.063, $-$0.027] & $-$0.020 [$-$0.036, $-$0.004] & $-$0.039 [$-$0.047, $-$0.029] & 0.44 [0.11, 0.88] & 0.85 [0.54, 1.52] \\
+Gate $-$ G-acc & $R_\tau$ & $-$0.020 [$-$0.026, $-$0.014] & $-$0.026 [$-$0.031, $-$0.020] & $-$0.043 [$-$0.050, $-$0.037] & 1.29 [0.92, 1.84] & 2.18 [1.61, 3.04] \\
+Gate $-$ G-acc & NDCG@10 & $+$0.0001 [$-$0.0010, $+$0.0012] & $-$0.0006 [$-$0.0016, $+$0.0003] & $-$0.0003 [$-$0.0014, $+$0.0009] & -- & -- \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Cross-evaluation: placebo-chosen lists scored under $R_{\mathrm{ID}}$ (exploratory)}} \\
+ & & & Gate-perm & Gate-gauss & & \\
+\cmidrule(lr){4-5}
+KuaiRec: Gate-placebo $-$ Gate & Conf / $C_b$ / $R_\tau$ & & $+$0.063 / $+$0.042 / $+$0.053 & $+$0.066 / $+$0.044 / $+$0.058 & & \\
+KuaiRec: Gate-placebo $-$ Gate & NDCG@10 & & $-$0.0004 [$-$0.0020, $+$0.0012] & $+$0.0009 [$-$0.0008, $+$0.0026] & & \\
+KuaiRec: Gate-placebo $-$ G-acc & Conf / $C_b$ / $R_\tau$ & & $+$0.004 / $+$0.012 / $+$0.002$^{\dagger}$ & $+$0.007 / $+$0.013 / $+$0.005 & & \\
+KuaiRec: Gate-placebo & Viol.\ (Conf) & 0\% (Gate) & 39.4\% & 40.8\% & & \\
+KuaiRand: Gate-placebo $-$ Gate & Conf / $C_b$ / $R_\tau$ & & $+$0.051 / $+$0.037 / $+$0.020 & $+$0.061 / $+$0.044 / $+$0.027 & & \\
+KuaiRand: Gate-placebo $-$ Gate & NDCG@10 & & n.s. & n.s. & & \\
+KuaiRand: Gate-placebo $-$ G-acc & Conf / $C_b$ / $R_\tau$ & & n.s.\ / n.s.\ / $+$0.003$^{\dagger}$ & n.s.\ / n.s.\ / $+$0.011 & & \\
+KuaiRand: Gate-placebo & Viol.\ (Conf) & 0\% (Gate) & 26.1\% & 25.7\% & & \\
+\bottomrule
+\end{tabular}}
+\end{table*}

@@ -1,0 +1,355 @@
+{
+ "dataset": "kuairec",
+ "plan_sha256": "890ae84d800bf7f05f907dce230b9ac38585d49b7811903bb64be1d1ca182422",
+ "module_sha256": "b4d367ccc315220eabce205c98ebe4fd86b56fe3e1c8786e719cc90e85a1ded0",
+ "seeds": [
+  101,
+  211,
+  307,
+  419,
+  523,
+  631,
+  743,
+  857,
+  967,
+  1087
+ ],
+ "n_draws": 10000,
+ "bootstrap_seed": 20261207,
+ "prop2_violations": {
+  "101": {
+   "PU-sweep": 0,
+   "PU-fine": 0
+  },
+  "211": {
+   "PU-sweep": 0,
+   "PU-fine": 0
+  },
+  "307": {
+   "PU-sweep": 0,
+   "PU-fine": 0
+  },
+  "419": {
+   "PU-sweep": 0,
+   "PU-fine": 0
+  },
+  "523": {
+   "PU-sweep": 0,
+   "PU-fine": 0
+  },
+  "631": {
+   "PU-sweep": 0,
+   "PU-fine": 0
+  },
+  "743": {
+   "PU-sweep": 0,
+   "PU-fine": 0
+  },
+  "857": {
+   "PU-sweep": 0,
+   "PU-fine": 0
+  },
+  "967": {
+   "PU-sweep": 0,
+   "PU-fine": 0
+  },
+  "1087": {
+   "PU-sweep": 0,
+   "PU-fine": 0
+  }
+ },
+ "selected": {
+  "101": {
+   "alpha_max": 1.0,
+   "G-conf": 0.1,
+   "G-acc": 0.5
+  },
+  "211": {
+   "alpha_max": 1.0,
+   "G-conf": 0.15,
+   "G-acc": 0.5
+  },
+  "307": {
+   "alpha_max": 1.0,
+   "G-conf": 0.2,
+   "G-acc": 0.5
+  },
+  "419": {
+   "alpha_max": 1.0,
+   "G-conf": 0.15,
+   "G-acc": 0.5
+  },
+  "523": {
+   "alpha_max": 1.0,
+   "G-conf": 0.2,
+   "G-acc": 0.5
+  },
+  "631": {
+   "alpha_max": 1.0,
+   "G-conf": 0.15,
+   "G-acc": 0.5
+  },
+  "743": {
+   "alpha_max": 1.0,
+   "G-conf": 0.1,
+   "G-acc": 0.5
+  },
+  "857": {
+   "alpha_max": 1.0,
+   "G-conf": 0.15,
+   "G-acc": 0.5
+  },
+  "967": {
+   "alpha_max": 1.0,
+   "G-conf": 0.15,
+   "G-acc": 0.5
+  },
+  "1087": {
+   "alpha_max": 1.0,
+   "G-conf": 0.2,
+   "G-acc": 0.5
+  }
+ },
+ "replay": {
+  "101": {
+   "available": true,
+   "path": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/seed_runs/seed_101/rq23_kuairec_safeope_safety_iql/m4/bandit/iql_safety_constrained/per_user_metrics.csv",
+   "users_recomputed": 7176,
+   "users_archived": 7176,
+   "users_unmatched": 0,
+   "ndcg@10_max_abs_diff": 8.326672684688674e-17,
+   "ndcg@10_nan_mismatch": 0,
+   "ndcg@10_mean_new": 0.05685528278339206,
+   "ndcg@10_mean_archived": 0.056855282783392046,
+   "recall@10_max_abs_diff": 9.974659986866641e-17,
+   "recall@10_nan_mismatch": 0,
+   "recall@10_mean_new": 0.001490992514255511,
+   "recall@10_mean_archived": 0.0014909925142554963,
+   "avg_conflict_max_abs_diff": 9.71445146547012e-17,
+   "avg_conflict_nan_mismatch": 0,
+   "avg_conflict_mean_new": 0.27282761222913576,
+   "avg_conflict_mean_archived": 0.2728276122291357,
+   "alpha_max_abs_diff": 0.0,
+   "alpha_nan_mismatch": 0,
+   "alpha_mean_new": 0.4367335562987737,
+   "alpha_mean_archived": 0.4367335562987737,
+   "passed": true
+  },
+  "211": {
+   "available": true,
+   "path": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/seed_runs/seed_211/rq23_kuairec_safeope_safety_iql/m4/bandit/iql_safety_constrained/per_user_metrics.csv",
+   "users_recomputed": 7176,
+   "users_archived": 7176,
+   "users_unmatched": 0,
+   "ndcg@10_max_abs_diff": 8.326672684688674e-17,
+   "ndcg@10_nan_mismatch": 0,
+   "ndcg@10_mean_new": 0.05606730305582972,
+   "ndcg@10_mean_archived": 0.056067303055829715,
+   "recall@10_max_abs_diff": 9.974659986866641e-17,
+   "recall@10_nan_mismatch": 0,
+   "recall@10_mean_new": 0.0014816310302101753,
+   "recall@10_mean_archived": 0.0014816310302101603,
+   "avg_conflict_max_abs_diff": 8.326672684688674e-17,
+   "avg_conflict_nan_mismatch": 0,
+   "avg_conflict_mean_new": 0.27277747876222225,
+   "avg_conflict_mean_archived": 0.27277747876222225,
+   "alpha_max_abs_diff": 0.0,
+   "alpha_nan_mismatch": 0,
+   "alpha_mean_new": 0.4340928093645485,
+   "alpha_mean_archived": 0.4340928093645485,
+   "passed": true
+  },
+  "307": {
+   "available": true,
+   "path": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/seed_runs/seed_307/rq23_kuairec_safeope_safety_iql/m4/bandit/iql_safety_constrained/per_user_metrics.csv",
+   "users_recomputed": 7176,
+   "users_archived": 7176,
+   "users_unmatched": 0,
+   "ndcg@10_max_abs_diff": 8.326672684688674e-17,
+   "ndcg@10_nan_mismatch": 0,
+   "ndcg@10_mean_new": 0.05556844063184501,
+   "ndcg@10_mean_archived": 0.055568440631845,
+   "recall@10_max_abs_diff": 9.974659986866641e-17,
+   "recall@10_nan_mismatch": 0,
+   "recall@10_mean_new": 0.001470195822554885,
+   "recall@10_mean_archived": 0.00147019582255487,
+   "avg_conflict_max_abs_diff": 8.326672684688674e-17,
+   "avg_conflict_nan_mismatch": 0,
+   "avg_conflict_mean_new": 0.2726146670332473,
+   "avg_conflict_mean_archived": 0.27261466703324727,
+   "alpha_max_abs_diff": 0.0,
+   "alpha_nan_mismatch": 0,
+   "alpha_mean_new": 0.43701226309921964,
+   "alpha_mean_archived": 0.43701226309921964,
+   "passed": true
+  },
+  "419": {
+   "available": true,
+   "path": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/seed_runs/seed_419/rq23_kuairec_safeope_safety_iql/m4/bandit/iql_safety_constrained/per_user_metrics.csv",
+   "users_recomputed": 7176,
+   "users_archived": 7176,
+   "users_unmatched": 0,
+   "ndcg@10_max_abs_diff": 8.326672684688674e-17,
+   "ndcg@10_nan_mismatch": 0,
+   "ndcg@10_mean_new": 0.05620799344512784,
+   "ndcg@10_mean_archived": 0.056207993445127835,
+   "recall@10_max_abs_diff": 9.974659986866641e-17,
+   "recall@10_nan_mismatch": 0,
+   "recall@10_mean_new": 0.0014713480924790896,
+   "recall@10_mean_archived": 0.0014713480924790749,
+   "avg_conflict_max_abs_diff": 9.71445146547012e-17,
+   "avg_conflict_nan_mismatch": 0,
+   "avg_conflict_mean_new": 0.27281301250969325,
+   "avg_conflict_mean_archived": 0.27281301250969325,
+   "alpha_max_abs_diff": 0.0,
+   "alpha_nan_mismatch": 0,
+   "alpha_mean_new": 0.4346989966555184,
+   "alpha_mean_archived": 0.4346989966555184,
+   "passed": true
+  },
+  "523": {
+   "available": true,
+   "path": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/seed_runs/seed_523/rq23_kuairec_safeope_safety_iql/m4/bandit/iql_safety_constrained/per_user_metrics.csv",
+   "users_recomputed": 7176,
+   "users_archived": 7176,
+   "users_unmatched": 0,
+   "ndcg@10_max_abs_diff": 8.326672684688674e-17,
+   "ndcg@10_nan_mismatch": 0,
+   "ndcg@10_mean_new": 0.05546135288966844,
+   "ndcg@10_mean_archived": 0.055461352889668435,
+   "recall@10_max_abs_diff": 9.974659986866641e-17,
+   "recall@10_nan_mismatch": 0,
+   "recall@10_mean_new": 0.001463663265747188,
+   "recall@10_mean_archived": 0.001463663265747173,
+   "avg_conflict_max_abs_diff": 8.326672684688674e-17,
+   "avg_conflict_nan_mismatch": 0,
+   "avg_conflict_mean_new": 0.27267716472013764,
+   "avg_conflict_mean_archived": 0.2726771647201376,
+   "alpha_max_abs_diff": 0.0,
+   "alpha_nan_mismatch": 0,
+   "alpha_mean_new": 0.4384057971014493,
+   "alpha_mean_archived": 0.4384057971014493,
+   "passed": true
+  },
+  "631": {
+   "available": true,
+   "path": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/seed_runs/seed_631/rq23_kuairec_safeope_safety_iql/m4/bandit/iql_safety_constrained/per_user_metrics.csv",
+   "users_recomputed": 7176,
+   "users_archived": 7176,
+   "users_unmatched": 0,
+   "ndcg@10_max_abs_diff": 8.326672684688674e-17,
+   "ndcg@10_nan_mismatch": 0,
+   "ndcg@10_mean_new": 0.05612048362199451,
+   "ndcg@10_mean_archived": 0.056120483621994496,
+   "recall@10_max_abs_diff": 9.974659986866641e-17,
+   "recall@10_nan_mismatch": 0,
+   "recall@10_mean_new": 0.0014698367983095025,
+   "recall@10_mean_archived": 0.001469836798309488,
+   "avg_conflict_max_abs_diff": 8.326672684688674e-17,
+   "avg_conflict_nan_mismatch": 0,
+   "avg_conflict_mean_new": 0.2726599770969549,
+   "avg_conflict_mean_archived": 0.2726599770969548,
+   "alpha_max_abs_diff": 0.0,
+   "alpha_nan_mismatch": 0,
+   "alpha_mean_new": 0.4347129319955407,
+   "alpha_mean_archived": 0.4347129319955407,
+   "passed": true
+  },
+  "743": {
+   "available": true,
+   "path": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/seed_runs/seed_743/rq23_kuairec_safeope_safety_iql/m4/bandit/iql_safety_constrained/per_user_metrics.csv",
+   "users_recomputed": 7176,
+   "users_archived": 7176,
+   "users_unmatched": 0,
+   "ndcg@10_max_abs_diff": 8.326672684688674e-17,
+   "ndcg@10_nan_mismatch": 0,
+   "ndcg@10_mean_new": 0.05666259123537277,
+   "ndcg@10_mean_archived": 0.056662591235372754,
+   "recall@10_max_abs_diff": 9.974659986866641e-17,
+   "recall@10_nan_mismatch": 0,
+   "recall@10_mean_new": 0.0014962997052712804,
+   "recall@10_mean_archived": 0.001496299705271265,
+   "avg_conflict_max_abs_diff": 8.326672684688674e-17,
+   "avg_conflict_nan_mismatch": 0,
+   "avg_conflict_mean_new": 0.2726888155326081,
+   "avg_conflict_mean_archived": 0.2726888155326081,
+   "alpha_max_abs_diff": 0.0,
+   "alpha_nan_mismatch": 0,
+   "alpha_mean_new": 0.4404403567447046,
+   "alpha_mean_archived": 0.4404403567447046,
+   "passed": true
+  },
+  "857": {
+   "available": true,
+   "path": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/seed_runs/seed_857/rq23_kuairec_safeope_safety_iql/m4/bandit/iql_safety_constrained/per_user_metrics.csv",
+   "users_recomputed": 7176,
+   "users_archived": 7176,
+   "users_unmatched": 0,
+   "ndcg@10_max_abs_diff": 8.326672684688674e-17,
+   "ndcg@10_nan_mismatch": 0,
+   "ndcg@10_mean_new": 0.05644140884914416,
+   "ndcg@10_mean_archived": 0.05644140884914415,
+   "recall@10_max_abs_diff": 9.974659986866641e-17,
+   "recall@10_nan_mismatch": 0,
+   "recall@10_mean_new": 0.0014821553646953063,
+   "recall@10_mean_archived": 0.0014821553646952917,
+   "avg_conflict_max_abs_diff": 8.326672684688674e-17,
+   "avg_conflict_nan_mismatch": 0,
+   "avg_conflict_mean_new": 0.2728711054719855,
+   "avg_conflict_mean_archived": 0.2728711054719855,
+   "alpha_max_abs_diff": 0.0,
+   "alpha_nan_mismatch": 0,
+   "alpha_mean_new": 0.4360716276477146,
+   "alpha_mean_archived": 0.4360716276477146,
+   "passed": true
+  },
+  "967": {
+   "available": true,
+   "path": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/seed_runs/seed_967/rq23_kuairec_safeope_safety_iql/m4/bandit/iql_safety_constrained/per_user_metrics.csv",
+   "users_recomputed": 7176,
+   "users_archived": 7176,
+   "users_unmatched": 0,
+   "ndcg@10_max_abs_diff": 8.326672684688674e-17,
+   "ndcg@10_nan_mismatch": 0,
+   "ndcg@10_mean_new": 0.05652695880181864,
+   "ndcg@10_mean_archived": 0.05652695880181863,
+   "recall@10_max_abs_diff": 9.974659986866641e-17,
+   "recall@10_nan_mismatch": 0,
+   "recall@10_mean_new": 0.0014821925988836747,
+   "recall@10_mean_archived": 0.0014821925988836597,
+   "avg_conflict_max_abs_diff": 8.326672684688674e-17,
+   "avg_conflict_nan_mismatch": 0,
+   "avg_conflict_mean_new": 0.27263688829374005,
+   "avg_conflict_mean_archived": 0.27263688829374,
+   "alpha_max_abs_diff": 0.0,
+   "alpha_nan_mismatch": 0,
+   "alpha_mean_new": 0.4343157748049052,
+   "alpha_mean_archived": 0.4343157748049052,
+   "passed": true
+  },
+  "1087": {
+   "available": true,
+   "path": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/seed_runs/seed_1087/rq23_kuairec_safeope_safety_iql/m4/bandit/iql_safety_constrained/per_user_metrics.csv",
+   "users_recomputed": 7176,
+   "users_archived": 7176,
+   "users_unmatched": 0,
+   "ndcg@10_max_abs_diff": 8.326672684688674e-17,
+   "ndcg@10_nan_mismatch": 0,
+   "ndcg@10_mean_new": 0.055553288791407175,
+   "ndcg@10_mean_archived": 0.055553288791407154,
+   "recall@10_max_abs_diff": 9.974659986866641e-17,
+   "recall@10_nan_mismatch": 0,
+   "recall@10_mean_new": 0.001463181535525491,
+   "recall@10_mean_archived": 0.001463181535525476,
+   "avg_conflict_max_abs_diff": 8.326672684688674e-17,
+   "avg_conflict_nan_mismatch": 0,
+   "avg_conflict_mean_new": 0.27253475553857714,
+   "avg_conflict_mean_archived": 0.2725347555385771,
+   "alpha_max_abs_diff": 0.0,
+   "alpha_nan_mismatch": 0,
+   "alpha_mean_new": 0.43552814938684503,
+   "alpha_mean_archived": 0.43552814938684503,
+   "passed": true
+  }
+ }
+}

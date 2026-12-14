@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\centering
+\caption{Gate ablation under the item-complete reference $R_{\mathrm{ID}}$ (ten-seed means). Each row removes or replaces one component of the gate; all other components are unchanged. Viol.: share of user--seed pairs whose list is more conflicted than the user's own BC list on that measure. The criterion variants apply the same gate with $C_b$ or $R_\tau$ in place of Conf. On KuaiRec the validation rule already selects $\alpha_{\max}=1$ on every seed, so the no-cap row equals the full gate; on KuaiRand it is from the archived $\alpha_{\max}$ sweep, for which shared-score measures were not computed (--). On KuaiRand EV meets the average constraint, so G-conf equals EV.}
+\label{tab:ablation}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Variant & NDCG@10 & Conf & $C_b$ & $R_\tau$ & Viol.\ Conf (\%) & Viol.\ $C_b$ (\%) & Viol.\ $R_\tau$ (\%) \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{KuaiRec}} \\
+Gate (Conf criterion, graded) & 0.0586 & 0.366 & 0.399 & 0.436 & 0.0 & 26.6 & 30.6 \\
+Gate-bin: binary fallback instead of graded search & 0.0562 & 0.383 & 0.410 & 0.449 & 0.0 & 16.3 & 18.0 \\
+No accuracy cap ($\alpha_{\max}=1$) & \multicolumn{7}{c}{identical to the full gate} \\
+Gate-$C_b$: criterion $C_b$ instead of Conf & 0.0582 & 0.400 & 0.364 & 0.472 & 35.1 & 0.0 & 43.8 \\
+Gate-$R_\tau$: criterion $R_\tau$ instead of Conf & 0.0575 & 0.398 & 0.418 & 0.386 & 29.5 & 32.4 & 0.0 \\
+No per-user gate: global weight (G-conf) & 0.0589 & 0.428 & 0.436 & 0.493 & 47.7 & 49.6 & 53.8 \\
+No gate: EV ($\alpha=1$ for all users) & 0.0627 & 0.445 & 0.466 & 0.505 & 51.9 & 57.2 & 56.3 \\
+Reference only: BC ($\alpha=0$) & 0.0493 & 0.432 & 0.432 & 0.473 & 0.0 & 0.0 & 0.0 \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{KuaiRand}} \\
+Gate (Conf criterion, graded) & 0.0110 & 0.393 & 0.410 & 0.489 & 0.0 & 10.8 & 23.8 \\
+Gate-bin: binary fallback instead of graded search & 0.0111 & 0.399 & 0.416 & 0.497 & 0.0 & 9.0 & 19.9 \\
+No accuracy cap ($\alpha_{\max}=1$) & 0.0112 & 0.379 & -- & -- & 0.0 & -- & -- \\
+Gate-$C_b$: criterion $C_b$ instead of Conf & 0.0111 & 0.407 & 0.401 & 0.501 & 14.7 & 0.0 & 28.0 \\
+Gate-$R_\tau$: criterion $R_\tau$ instead of Conf & 0.0116 & 0.443 & 0.444 & 0.452 & 23.5 & 22.1 & 0.0 \\
+No per-user gate: global weight (G-conf) & 0.0112 & 0.397 & 0.419 & 0.506 & 18.3 & 24.4 & 33.5 \\
+No gate: EV ($\alpha=1$ for all users) & 0.0112 & 0.397 & 0.419 & 0.506 & 18.3 & 24.4 & 33.5 \\
+Reference only: BC ($\alpha=0$) & 0.0092 & 0.506 & 0.506 & 0.563 & 0.0 & 0.0 & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}

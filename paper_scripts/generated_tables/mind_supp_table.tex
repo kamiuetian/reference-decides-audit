@@ -1,0 +1,42 @@
+\begin{table*}[!t]
+\centering
+\caption{MIND illustration details. Upper block: engagement validity, per-impression AUC of clicked against shown-but-not-clicked items, averaged per user (2,000-draw user bootstrap), with the user state at the impression and at the training boundary. Lower block: Gate contrasts under each gating reference ($\alpha_{\max}$ and both global weights re-selected per reference on validation), 10,000-draw user bootstrap; Holm-adjusted $p\le0.001$ except the Gaussian-gated NDCG@10 cross-evaluation ($p_{\mathrm{Holm}}=0.037$) and where an interval includes zero. Under $R_{\mathrm{text}}$ and both placebos G-conf selects $\alpha=1$ and is EV; under the Gaussian placebo G-acc does too, so its two rows coincide. Last block: EV $-$ BC under each scoring reference, including the synthetic sparse reference $R_{\mathrm{ret}}$, and the real-minus-placebo differences used by the Check~4 magnitude rule (exploratory; shared user bootstrap, 13,851 users). Every $C_b$ and $R_\tau$ entry of the gate, cross-evaluation and EV $-$ BC blocks has a 95\% interval excluding zero, except $R_\tau$ under $R_{\mathrm{ret}}$ ($+0.0047$ [$-0.0085$, $+0.0176$]); so do all six real-minus-placebo differences (intervals in the project repository).}
+\label{tab:mindsupp}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Score & AUC, state at impression & AUC, training-boundary state \\
+\midrule
+$R_{\mathrm{text}}$ & 0.603 [0.599, 0.607] & 0.604 [0.600, 0.608] \\
+$R_{\mathrm{cat}}$ & 0.565 [0.562, 0.569] & 0.563 [0.559, 0.567] \\
+Control: SVD-64 history similarity & 0.490 [0.487, 0.492] & 0.489 [0.487, 0.492] \\
+Control: MF score & 0.504 [0.501, 0.506] & -- \\
+Control: co-click score (BC analogue) & 0.482 [0.480, 0.485] & 0.482 [0.479, 0.485] \\
+Recent popularity (EV analogue) & 0.545 [0.541, 0.549] & -- \\
+Training popularity & 0.482 [0.480, 0.485] & -- \\
+\midrule
+Gating reference: contrast & Conf & $C_b$ / $R_\tau$ / NDCG@10 \\
+\midrule
+$R_{\mathrm{text}}$: Gate $-$ G-conf & $-0.0447$ [$-0.0458$, $-0.0435$] & $-0.0571$ / $-0.0519$ / $-0.0065$ \\
+$R_{\mathrm{text}}$: Gate $-$ G-acc & $-0.0513$ [$-0.0526$, $-0.0501$] & $-0.0408$ / $-0.0603$ / $-0.0045$ \\
+Permuted: Gate $-$ G-conf & $-0.0451$ [$-0.0462$, $-0.0439$] & $-0.0531$ / $-0.0536$ / $-0.0068$ \\
+Permuted: Gate $-$ G-acc & $-0.0564$ [$-0.0577$, $-0.0550$] & $-0.0073$ / $-0.0386$ / $+0.0125$ \\
+Gaussian: Gate $-$ G-conf & $-0.0430$ [$-0.0442$, $-0.0419$] & $-0.0551$ / $-0.0494$ / $-0.0094$ \\
+Gaussian: Gate $-$ G-acc & $-0.0430$ [$-0.0442$, $-0.0419$] & $-0.0551$ / $-0.0494$ / $-0.0094$ \\
+$R_{\mathrm{cat}}$: Gate $-$ G-conf & $-0.0797$ [$-0.0814$, $-0.0780$] & $-0.1027$ / $-0.1196$ / $+0.0228$ \\
+$R_{\mathrm{cat}}$: Gate $-$ G-acc & $-0.0820$ [$-0.0837$, $-0.0802$] & $-0.1110$ / $-0.1067$ / $+0.0099$ \\
+Permuted-gated $-$ real Gate, scored under $R_{\mathrm{text}}$ & $+0.0447$ [$+0.0436$, $+0.0458$] & $+0.0280$ / $+0.0482$ / $-0.0003$ \\
+Gaussian-gated $-$ real Gate, scored under $R_{\mathrm{text}}$ & $+0.0455$ [$+0.0443$, $+0.0466$] & $+0.0312$ / $+0.0501$ / $-0.0029$ \\
+\midrule
+Scoring reference: contrast & Conf & $C_b$ / $R_\tau$ / NDCG@10 \\
+\midrule
+$R_{\mathrm{text}}$: EV $-$ BC & $-0.0407$ [$-0.0427$, $-0.0386$] & $+0.0628$ / $-0.0065$ / -- \\
+Permuted: EV $-$ BC & $-0.0369$ [$-0.0389$, $-0.0349$] & $+0.0514$ / $+0.0110$ / -- \\
+Gaussian: EV $-$ BC & $-0.0443$ [$-0.0463$, $-0.0422$] & $+0.0581$ / $+0.0050$ / -- \\
+$R_{\mathrm{ret}}$ (sparse): EV $-$ BC & $+0.1021$ [$+0.0997$, $+0.1045$] & $-0.2008$ / $+0.0047$ / -- \\
+EV $-$ BC, $R_{\mathrm{text}}$ minus permuted & $-0.0038$ [$-0.0062$, $-0.0012$] & $+0.0114$ / $-0.0175$ / -- \\
+EV $-$ BC, $R_{\mathrm{text}}$ minus Gaussian & $+0.0036$ [$+0.0011$, $+0.0063$] & $+0.0047$ / $-0.0115$ / -- \\
+\bottomrule
+\end{tabular}
+\end{table*}

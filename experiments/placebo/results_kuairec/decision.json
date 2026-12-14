@@ -1,0 +1,108 @@
+{
+ "perm": {
+  "verdict": "mixed",
+  "table": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "placebo": -0.0604380254431173,
+    "real": -0.0623997943642564,
+    "ratio": 0.9685612918900446,
+    "placebo_excludes_0": true
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "placebo": -0.03248289808534,
+    "real": -0.0366156932148517,
+    "ratio": 0.8871304960618528,
+    "placebo_excludes_0": true
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "placebo": -0.0585937962995397,
+    "real": -0.0571972903485214,
+    "ratio": 1.024415596307254,
+    "placebo_excludes_0": true
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "placebo": -0.0586822826095469,
+    "real": -0.0593463564610023,
+    "ratio": 0.9888102001360138,
+    "placebo_excludes_0": true
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "placebo": -0.0224141991001235,
+    "real": -0.0310713043864953,
+    "ratio": 0.7213794059404056,
+    "placebo_excludes_0": true
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "placebo": -0.0537985171158214,
+    "real": -0.0521511543431571,
+    "ratio": 1.0315882321956782,
+    "placebo_excludes_0": true
+   }
+  ]
+ },
+ "gauss": {
+  "verdict": "reference-agnostic",
+  "table": [
+   {
+    "contrast": "PU - G-conf",
+    "measure": "own",
+    "placebo": -0.0542517170909492,
+    "real": -0.0623997943642564,
+    "ratio": 0.8694214082542786,
+    "placebo_excludes_0": true
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "c_b",
+    "placebo": -0.0322500195053417,
+    "real": -0.0366156932148517,
+    "ratio": 0.880770420379772,
+    "placebo_excludes_0": true
+   },
+   {
+    "contrast": "PU - G-conf",
+    "measure": "r_tau",
+    "placebo": -0.0560758082497213,
+    "real": -0.0571972903485214,
+    "ratio": 0.9803927407755411,
+    "placebo_excludes_0": true
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "own",
+    "placebo": -0.0566277922684701,
+    "real": -0.0593463564610023,
+    "ratio": 0.9541915569101764,
+    "placebo_excludes_0": true
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "c_b",
+    "placebo": -0.026348154512171,
+    "real": -0.0310713043864953,
+    "ratio": 0.8479899712103123,
+    "placebo_excludes_0": true
+   },
+   {
+    "contrast": "PU - G-acc",
+    "measure": "r_tau",
+    "placebo": -0.0568311036789297,
+    "real": -0.0521511543431571,
+    "ratio": 1.0897381734827634,
+    "placebo_excludes_0": true
+   }
+  ]
+ }
+}

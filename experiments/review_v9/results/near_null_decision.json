@@ -1,0 +1,30 @@
+{
+ "kuairec": {
+  "R_ID": {
+   "measures_excluding_zero_for_both_placebos": {
+    "own": true,
+    "c_b": true,
+    "r_tau": true
+   },
+   "verdict": "informative"
+  }
+ },
+ "kuairand": {
+  "R_ID": {
+   "measures_excluding_zero_for_both_placebos": {
+    "own": false,
+    "c_b": false,
+    "r_tau": true
+   },
+   "verdict": "near-null"
+  },
+  "R_tag": {
+   "measures_excluding_zero_for_both_placebos": {
+    "own": true,
+    "c_b": true,
+    "r_tau": true
+   },
+   "verdict": "informative"
+  }
+ }
+}

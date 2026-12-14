@@ -1,0 +1,2 @@
+reward_mode,lambda_pop,ucb_alpha,mismatch
+binary,0.015,1.0,0

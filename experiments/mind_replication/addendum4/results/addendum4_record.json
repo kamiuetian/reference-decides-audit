@@ -1,0 +1,26 @@
+{
+ "n_impressions": 3509,
+ "auc": {
+  "train_pop": {
+   "effect": 0.5748119673415643,
+   "ci_low": 0.5631694328408874,
+   "ci_high": 0.5870592679993949,
+   "p": 0.0009995002498750624,
+   "n_users": 3240
+  },
+  "recent_pop": {
+   "effect": 0.5591307066397205,
+   "ci_low": 0.5470095017989974,
+   "ci_high": 0.5704103512503039,
+   "p": 0.0009995002498750624,
+   "n_users": 3240
+  }
+ },
+ "mean_shown": 69.62325448845824,
+ "mean_warm_shown": 14.95497292675976,
+ "plan_sha256": "d1451286a0d2b8a6841b26b356adc8a2175c318d24cf4bcce305e60b0918a5ec",
+ "module_sha": {
+  "mind_replication.py": "61e11f1cc646d655c9d0c83dfa3cdba3a80e552e1c36dfafe66793d43aed5bf9",
+  "mind_addendum4.py": "0f3d8021f51dcdb668b8fafb7cd83e4d0c74f44f9e48d6b1f508ab000208bbb2"
+ }
+}

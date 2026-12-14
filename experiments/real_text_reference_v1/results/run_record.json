@@ -1,0 +1,24 @@
+{
+ "dataset": "kuairec",
+ "plan_sha256": "e1ee71392bf2129bb49e46a72d7b4c37dc6a860ce63fac8e95fc821fce4a865f",
+ "module_sha": {
+  "gate_variants.py": "b4d367ccc315220eabce205c98ebe4fd86b56fe3e1c8786e719cc90e85a1ded0",
+  "dense_reference.py": "d4a083b86097aa13dc565eadc2538333ca3329af6cd11bcb855ea552751277d6",
+  "real_text.py": "37ce8381dd9a08a2770fe1337ca3ba77130fc85a1fdc7479a6fb183e2b173553"
+ },
+ "chosen_reference": null,
+ "seeds": [
+  101,
+  211,
+  307,
+  419,
+  523,
+  631,
+  743,
+  857,
+  967,
+  1087
+ ],
+ "n_draws": 10000,
+ "seconds": 928.9679145812988
+}

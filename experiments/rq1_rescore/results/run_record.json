@@ -1,0 +1,296 @@
+{
+ "plan_sha256": "fa56da1decff463aa760f6431d08757cc2388d8423f42637e07166700bea76df",
+ "module_sha": {
+  "pop_matched.py": "060bacd47824cc92eae0a07eee98b60d51dca447290f1e4bb8392878686f4414",
+  "placebo.py": "a9c0c0bac67246acfc75b6d35494d69685946bb2614e7ef8d40729c5447fae1a",
+  "validity_hard.py": "e6d3d6e8744deeefb6e89d158287afb4e0039ed2cede20555e7aeec65598bbf0",
+  "positive_control_v2.py": "f0c39cdb7dda908f37c0328b73f3b8aa79f51c223afa5c4a1aa7ba0187fcadd0",
+  "cat_reference.py": "120d552872519439cbea935aa41f7432e89fc86f783989c68201dad58359548b",
+  "rq1_rescore.py": "d462be65ba66464b9086ff3310d84378ccfce8279fe2dd62154b2b1cef18a71d"
+ },
+ "seeds": [
+  101,
+  211,
+  307,
+  419,
+  523,
+  631,
+  743,
+  857,
+  967,
+  1087
+ ],
+ "cat": {
+  "items": 9958,
+  "categories": 31,
+  "items_without_category": 0,
+  "mean_categories_per_item": 1.1964249849367343,
+  "distinct_category_sets": 314
+ },
+ "replay": [
+  {
+   "arm": "EV",
+   "seed": 101,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "BC",
+   "seed": 101,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "Prior-only",
+   "seed": 101,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "EV",
+   "seed": 211,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "BC",
+   "seed": 211,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "Prior-only",
+   "seed": 211,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "EV",
+   "seed": 307,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "BC",
+   "seed": 307,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "Prior-only",
+   "seed": 307,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "EV",
+   "seed": 419,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "BC",
+   "seed": 419,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "Prior-only",
+   "seed": 419,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "EV",
+   "seed": 523,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "BC",
+   "seed": 523,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "Prior-only",
+   "seed": 523,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "EV",
+   "seed": 631,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "BC",
+   "seed": 631,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "Prior-only",
+   "seed": 631,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "EV",
+   "seed": 743,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "BC",
+   "seed": 743,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "Prior-only",
+   "seed": 743,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "EV",
+   "seed": 857,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "BC",
+   "seed": 857,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "Prior-only",
+   "seed": 857,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "EV",
+   "seed": 967,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "BC",
+   "seed": 967,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "Prior-only",
+   "seed": 967,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "EV",
+   "seed": 1087,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "BC",
+   "seed": 1087,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-component-ablations-r3/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  },
+  {
+   "arm": "Prior-only",
+   "seed": 1087,
+   "users": 7176,
+   "rank_mismatch": 0,
+   "candidates": "/kaggle/input/notebooks/muhammadkamrancs/salsarec-kuairec-candidate-ablations-r2/Thesis-code/outputs/kuairec/rq23_kuairec_safeope_safety_iql/m3/candidates.jsonl"
+  }
+ ],
+ "integrity_ev_bc_rid_own": 0.013210483965514563,
+ "integrity_ok": true,
+ "AG_teststart": {
+  "svd64": {
+   "auc": 0.6170978326513468,
+   "ci": [
+    0.6154590243671278,
+    0.618694995280029
+   ],
+   "n_users": 7176,
+   "pop_balance_auc": 0.5111705102693359,
+   "age_balance_auc": 0.5225869514612241
+  },
+  "mf": {
+   "auc": 0.6093722537364304,
+   "ci": [
+    0.6075755163533086,
+    0.6109806385037612
+   ],
+   "n_users": 7176,
+   "pop_balance_auc": 0.5111705102693359,
+   "age_balance_auc": 0.5225869514612241
+  },
+  "minilm_id": {
+   "auc": 0.506284539698268,
+   "ci": [
+    0.5049829506369642,
+    0.5075797709909037
+   ],
+   "n_users": 7176,
+   "pop_balance_auc": 0.5111705102693359,
+   "age_balance_auc": 0.5225869514612241
+  },
+  "mml12": {
+   "auc": 0.49433053892588386,
+   "ci": [
+    0.49318057586965625,
+    0.49541266562689956
+   ],
+   "n_users": 7176,
+   "pop_balance_auc": 0.5111705102693359,
+   "age_balance_auc": 0.5225869514612241
+  },
+  "bgezh": {
+   "auc": 0.5121131603688572,
+   "ci": [
+    0.5109770940327184,
+    0.5132227238370282
+   ],
+   "n_users": 7176,
+   "pop_balance_auc": 0.5111705102693359,
+   "age_balance_auc": 0.5225869514612241
+  }
+ }
+}
