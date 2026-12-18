@@ -64,7 +64,9 @@ pip install -r requirements.txt
 
 **Kaggle notebooks.** Each study's `build_*_notebook.py` writes a Kaggle notebook. The notebook embeds the study's modules, checks their SHA-256 against the run record, and runs the protocol. These notebooks were run on Kaggle; they expect the processed datasets and the pipeline's frozen models as Kaggle inputs. The notebooks name those inputs by the Kaggle accounts that hosted them.
 
-**Local scripts.** Some local analysis scripts (for example `rq3_teststart_local.py`, and `paper_scripts/`) contain absolute paths from the authors' machine; adjust them to your checkout.
+**Figures.** `python paper_scripts/make_figures.py` redraws the paper's result charts and method diagrams from the files in this repository into `paper_scripts/figures/`. It needs only matplotlib; PyMuPDF, if installed, shrinks the fonts in the PDFs.
+
+**Local scripts.** Some local analysis scripts (for example `rq3_teststart_local.py`, and the table scripts in `paper_scripts/`) contain absolute paths from the authors' machine; adjust them to your checkout.
 
 **What is left out.** The per-seed result files (one row per user, arm and seed; several hundred megabytes) and the frozen models are not included. Every table and figure of the paper is built from the summary files in `results*/`.
 

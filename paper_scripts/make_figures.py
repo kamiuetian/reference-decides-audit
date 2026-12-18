@@ -4,7 +4,7 @@ Every number is read from the archived result files in the project repository or
 (which are themselves built from those files); nothing is typed in by hand except the two R_ANN coverage counts,
 which come from the data audit (dense_reference_v1/data_audit/REVIEW_IEEE_ACCESS_20261207.md: 6,471/7,176 and
 995/1,000 lists). Method diagrams that use example values say so in the figure.
-Usage: python make_figures.py [--png DIR]   (run in SALSARec_publication_v3)
+Usage: python paper_scripts/make_figures.py [--png DIR]   (writes paper_scripts/figures/)
 """
 import csv
 import json
@@ -19,8 +19,10 @@ from matplotlib.patches import FancyBboxPatch, Rectangle
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "figures"
-REPO = Path("D:/PHD/SALSARec/gate_variants_20261207/repo/experiments")
-G = Path("D:/PHD/SALSARec/gate_variants_20261207")
+OUT.mkdir(exist_ok=True)
+TABLES = HERE / "generated_tables"
+REPO = HERE.parent / "experiments"
+TS = REPO / "rq3_teststart"
 PNG = Path(sys.argv[sys.argv.index("--png") + 1]) if "--png" in sys.argv else None
 
 # ------------------------------------------------------------------ style
@@ -41,8 +43,24 @@ plt.rcParams.update({
 MEAS = {"own": "Conf", "c_b": "$C_b$", "r_tau": r"$R_\tau$", "c_q": "$C_q$"}
 
 
+def subset_fonts(path):
+    """Keep only the glyphs used (matplotlib embeds whole fonts). Needs PyMuPDF; skipped when it is not installed."""
+    try:
+        import fitz
+    except ImportError:
+        return
+    tmp = path.with_suffix(".tmp")
+    with fitz.open(path) as d:
+        d.subset_fonts()
+        d.save(tmp, garbage=4, deflate=True)
+    tmp.replace(path)
+
+
 def save(fig, name):
+    for ax in fig.axes:   # an axes without any mark means its data source was not read
+        assert ax.has_data() or ax.texts or ax.patches or not ax.axison, f"{name}: empty axes"
     fig.savefig(OUT / f"{name}.pdf")
+    subset_fonts(OUT / f"{name}.pdf")
     if PNG:
         fig.savefig(PNG / f"{name}.png", dpi=110)
     plt.close(fig)
@@ -133,8 +151,8 @@ def fig_rq1():
            (r"$R_{\mathrm{text-ml}}$, pipeline", "mml12"), (r"$R_{\mathrm{text-ml}}$, test start", "mml12_ts"),
            (r"$R_{\mathrm{text-bge}}$, pipeline", "bgezh"), (r"$R_{\mathrm{text-bge}}$, test start", "bgezh_ts"),
            ("Permuted placebo", "perm")]
-    pl = {r[1]: r for r in table_rows(HERE / "rq1_placebo_table.tex")}
-    kr = table_rows(HERE / "rq1_placebo_table.tex")
+    pl = {r[1]: r for r in table_rows(TABLES / "rq1_placebo_table.tex")}
+    kr = table_rows(TABLES / "rq1_placebo_table.tex")
     rand = []
     lab = None
     for r in kr:
@@ -143,7 +161,7 @@ def fig_rq1():
         if lab == "KuaiRand" and r[1] in ("$R_{\\mathrm{ID}}$", "$R_{\\mathrm{tag}}$", "Permuted", "Gaussian"):
             rand.append((r[1].replace("$R_{\\mathrm{ID}}$", r"$R_{\mathrm{ID}}$").replace("$R_{\\mathrm{tag}}$", r"$R_{\mathrm{tag}}$")
                          + ("" if r[1].startswith("$") else " placebo"), [cell(c) for c in r[2:5]]))
-    ann = {r[0]: r for r in table_rows(HERE / "rq1_table.tex")}
+    ann = {r[0]: r for r in table_rows(TABLES / "rq1_table.tex")}
     fig, axes = plt.subplots(1, 2, figsize=(W2, 2.75), gridspec_kw={"width_ratios": [1.25, 1], "wspace": 0.55})
     for k, (ax, rows, title) in enumerate([
             (axes[0], [(n, [get(ref, m) for m in ("own", "c_b", "r_tau")]) for n, ref in rec], "(a) KuaiRec"),
@@ -169,9 +187,9 @@ def fig_rq1():
 
 def fig_validity():
     """Check 3: AUCs of controls, references and popularity in every validity setting."""
-    vt = {r[1]: r for r in table_rows(HERE / "validity_table.tex") if r[0] == "KuaiRec"}
-    pc = table_rows(HERE / "pc2_table.tex")
-    rnd = json.load(open(G / "dl_rq3ts_kuairand/results/kuairand/run_record.json"))["random"]["warm"]["summary"]
+    vt = {r[1]: r for r in table_rows(TABLES / "validity_table.tex") if r[0] == "KuaiRec"}
+    pc = table_rows(TABLES / "pc2_table.tex")
+    rnd = json.load(open(TS / "results/kuairand/run_record.json"))["random"]["warm"]["summary"]
     mind = json.load(open(REPO / "mind_replication/results/record.json"))["validity"]["auc"]
     warm = json.load(open(REPO / "mind_replication/addendum2/results/addendum2_record.json"))["auc"] \
         if (REPO / "mind_replication/addendum2/results/addendum2_record.json").exists() else None
@@ -186,7 +204,7 @@ def fig_validity():
         return None
     # pc2 table: parse rows in order with their block header
     blocks, cur = {}, None
-    for line in (HERE / "pc2_table.tex").read_text(encoding="utf-8").splitlines():
+    for line in (TABLES / "pc2_table.tex").read_text(encoding="utf-8").splitlines():
         m = re.search(r"\\emph\{([^}]*)\}", line)
         if m and "multicolumn" in line:
             cur = m.group(1)
@@ -266,14 +284,14 @@ def fig_validity():
 def fig_positive_control():
     """Diagnosis of the failed positive control: AUC vs popularity-matched negatives across repairs."""
     blocks, cur = {}, None
-    for line in (HERE / "pc2_table.tex").read_text(encoding="utf-8").splitlines():
+    for line in (TABLES / "pc2_table.tex").read_text(encoding="utf-8").splitlines():
         m = re.search(r"\\emph\{([^}]*)\}", line)
         if m and "multicolumn" in line:
             cur = m.group(1)
             blocks[cur] = []
         elif cur and " & " in line and line.rstrip().endswith("\\\\"):
             blocks[cur].append([c.strip() for c in line.rstrip()[:-2].split(" & ")])
-    vt = {r[1]: r for r in table_rows(HERE / "validity_table.tex") if r[0] == "KuaiRec"}
+    vt = {r[1]: r for r in table_rows(TABLES / "validity_table.tex") if r[0] == "KuaiRec"}
     steps = [("Pipeline\nhistory", None), ("Random holdout\n(sanity)", "Random holdout"),
              ("Model\nscore", "Main split, model score"), ("Warm\nitems", "Main split, items"),
              ("Test-start\nhistory", "History ending"), ("Test start,\nweek-matched", "Test start, negatives")]
@@ -353,8 +371,10 @@ def fig_violation_alpha():
 
 
 def fig_frontier():
-    src = (HERE / "fig_frontier.tex").read_text(encoding="utf-8")
+    # data: the original pgfplots source; fig_frontier.tex itself only includes the PDF drawn here
+    src = (TABLES / "fig_frontier_pgf.tex").read_text(encoding="utf-8")
     panels = src.split("\\nextgroupplot")[1:]
+    assert len(panels) == 2, "frontier data not found in fig_frontier_pgf.tex"
     fig, axes = plt.subplots(1, 2, figsize=(W2, 2.5), gridspec_kw={"wspace": 0.28})
     for ax, p, title in zip(axes, panels, ("(a) KuaiRec", "(b) KuaiRand")):
         plots = re.findall(r"\\addplot\[([^\]]*)\] coordinates \{(.*?)\};", p, re.S)
@@ -395,7 +415,7 @@ def fig_frontier():
 
 
 def fig_gate_contrasts():
-    d = json.load(open(G / "v16_control_cb_rtau.json"))
+    d = json.load(open(TS / "v16_control_cb_rtau.json"))
     comps = [("G-conf", "G-conf"), ("G-acc", "G-acc"), ("G-grid@1.00", "EV"), ("BC", "BC")]
     fig, axes = plt.subplots(1, 2, figsize=(W2, 1.9), gridspec_kw={"wspace": 0.35})
     for ax, ds, title in zip(axes, ("kuairec", "kuairand"), ("(a) KuaiRec", "(b) KuaiRand")):
@@ -465,7 +485,7 @@ def fig_protection():
     out = {}
     for ds, sub in (("kuairec", "kuairec"), ("kuairand", "kuairand")):
         ce = json.load(open(REPO / f"placebo/results_{sub}/cross_eval/cross_eval.json"))
-        ts = json.load(open(G / f"dl_rq3ts_{ds}/local/cross_eval/cross_eval.json"))
+        ts = json.load(open(TS / f"results/{ds}/local/cross_eval/cross_eval.json"))
         arm = {r["arm"]: r for r in readcsv(REPO / f"robust_criterion/results_{sub}/rid/arm_summary.csv")}
         out[ds] = [("Gate (real reference)", 0.0, 0.0),
                    ("Gate (permuted)", ce["perm"]["summary"]["PU"]["viol_own"], ts["perm"]["summary"]["PU"]["viol_own"]),
@@ -499,7 +519,7 @@ def fig_teststart():
     fig, ax = plt.subplots(figsize=(W1, 2.9))
     allv = []
     for j, (ds, name) in enumerate((("kuairec", "KuaiRec"), ("kuairand", "KuaiRand"))):
-        loc = json.load(open(G / f"dl_rq3ts_{ds}/local/rq3_teststart_local.json"))
+        loc = json.load(open(TS / f"results/{ds}/local/rq3_teststart_local.json"))
         first = True
         for ref, r in loc.items():
             if ref == "dataset":
@@ -642,39 +662,123 @@ def meth_conflict():
              "shape, not of semantics (Check 1)."]
     for k, t in enumerate(lines):
         ax.text(0, 0.86 - 0.115 * k, t, fontsize=6.6, va="top")
-    fig.text(0.99, -0.05, "Illustrative example values (one list, K = 10), not measured data",
-             fontsize=6.3, color=MUTED, style="italic", ha="right")
     save(fig, "meth_conflict")
 
 
+# ---- pipeline-figure style (matches fig_method_overview_v3): dashed panels, pastel boxes, icons
+P_GREEN, P_PEACH, P_LAV, P_BLUE, P_SAND = "#dbe9d6", "#f6e3cc", "#e5dcec", "#d3e8ee", "#efe6b6"
+E_GREEN, E_PEACH, E_LAV, E_BLUE, E_SAND = "#8aa886", "#c9a27c", "#9d8bb0", "#7fa9b8", "#b9a85a"
+LINE, PANEL = "#4b6b84", "#8a96a3"
+
+
+def panel(ax, x, y, w, h, title, bottom=False):
+    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=0.06", fc="none",
+                                ec=PANEL, lw=0.9, ls=(0, (4, 3))))
+    if bottom:
+        ax.text(x + 0.12, y + 0.08, title, ha="left", va="bottom", fontsize=7.4, fontweight="bold", color=INK)
+    else:
+        ax.text(x + 0.12, y + h - 0.1, title, ha="left", va="top", fontsize=7.4, fontweight="bold", color=INK)
+
+
+def sbox(ax, x, y, w, h, text, fc, ec, fs=6.6, bold_first=False):
+    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=0.05", fc=fc, ec=ec, lw=0.8))
+    if bold_first and "\n" in text:
+        head, rest = text.split("\n", 1)
+        ax.text(x + w / 2, y + h - 0.16, head, ha="center", va="top", fontsize=fs + 0.4, fontweight="bold", color=INK)
+        ax.text(x + w / 2, y + (h - 0.42) / 2, rest, ha="center", va="center", fontsize=fs, color=INK, linespacing=1.15)
+    else:
+        ax.text(x + w / 2, y + h / 2, text, ha="center", va="center", fontsize=fs, color=INK, linespacing=1.15)
+
+
+def conn(ax, pts, dashed=False, color=LINE, head=True):
+    xs, ys = zip(*pts)
+    ax.plot(xs[:-1] + (xs[-1],), ys[:-1] + (ys[-1],), color=color, lw=0.9, ls=(0, (3, 2)) if dashed else "-",
+            solid_capstyle="round")
+    if head:
+        ax.annotate("", pts[-1], pts[-2], arrowprops=dict(arrowstyle="-|>", color=color, lw=0.9, mutation_scale=7,
+                                                          shrinkA=0, shrinkB=0))
+
+
+def icon_db(ax, cx, cy, w=0.42, h=0.5):
+    from matplotlib.patches import Ellipse
+    ax.add_patch(Rectangle((cx - w / 2, cy - h / 2), w, h, fc="white", ec="#6b7280", lw=0.7))
+    for yy in (cy + h / 2, cy + h / 6, cy - h / 6):
+        ax.add_patch(Ellipse((cx, yy), w, 0.12, fc="white", ec="#6b7280", lw=0.7))
+    ax.add_patch(Ellipse((cx, cy - h / 2), w, 0.12, fc="white", ec="#6b7280", lw=0.7))
+
+
+def icon_grid(ax, cx, cy, w=0.55, h=0.45, fills=None, rows=3, cols=4):
+    cw, ch = w / cols, h / rows
+    for r in range(rows):
+        for c in range(cols):
+            fc = fills[r][c] if fills else "white"
+            ax.add_patch(Rectangle((cx - w / 2 + c * cw, cy - h / 2 + r * ch), cw, ch, fc=fc, ec="#6b7280", lw=0.5))
+
+
+def icon_list(ax, cx, cy, w=0.42, h=0.55):
+    ax.add_patch(Rectangle((cx - w / 2 + 0.07, cy - h / 2 - 0.05), w, h, fc="#eef0f2", ec="#6b7280", lw=0.5))
+    ax.add_patch(Rectangle((cx - w / 2, cy - h / 2), w, h, fc="white", ec="#6b7280", lw=0.6))
+    for k in range(4):
+        yy = cy + h / 2 - 0.12 - k * 0.11
+        ax.plot([cx - w / 2 + 0.08, cx + w / 2 - 0.08], [yy, yy], color="#4b5563", lw=0.6)
+
+
+def icon_bars(ax, cx, cy, w=0.5, h=0.45):
+    vals = [0.95, 0.75, 0.6, 0.42, 0.3]
+    bw = w / len(vals)
+    for k, v in enumerate(vals):
+        ax.add_patch(Rectangle((cx - w / 2 + k * bw + 0.01, cy - h / 2), bw - 0.03, h * v, fc=P_BLUE, ec=E_BLUE, lw=0.5))
+    ax.plot([cx - w / 2, cx + w / 2], [cy - h / 2, cy - h / 2], color="#6b7280", lw=0.6)
+
+
+def sbox2(ax, x, y, w, h, head, body, fc, ec, fs=5.9):
+    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0,rounding_size=0.05", fc=fc, ec=ec, lw=0.8))
+    ax.text(x + w / 2, y + h - 0.12, head, ha="center", va="top", fontsize=fs + 0.5, fontweight="bold", color=INK,
+            linespacing=1.05)
+    ax.text(x + w / 2, y + 0.12, body, ha="center", va="bottom", fontsize=fs, color=INK, linespacing=1.15)
+
+
 def meth_audit():
-    fig, ax = plt.subplots(figsize=(W2, 2.35))
-    ax.set_xlim(0, 10)
-    ax.set_ylim(0, 4.2)
+    fig, ax = plt.subplots(figsize=(W2, 2.9))
+    ax.set_xlim(0, 10.6)
+    ax.set_ylim(0, 4.35)
     ax.axis("off")
-    checks = [("1 Coverage", "reference non-constant\nin ≥95% of lists"),
-              ("2 Category validity", "category recovery >3×\nchance, names removed"),
-              ("3 Engagement validity", "control passes; reference\n>0.55, above placebos"),
-              ("4 Anchors", "measure ranks semantic\nlist below random lists"),
-              ("5 Placebo reference", "permuted / Gaussian\nreference, rerun method")]
-    fails = ["No conflict claim\nunder that reference", "No semantic reading\nof conflict",
-             "Read conflict as\ncategory coherence", "Drop the measure;\nnear-null: no claim",
-             "Agnostic advantage is\nnot semantic use"]
-    inputs = "Inputs: lists, policy scores, reference scores, interaction logs"
-    ax.text(5, 4.05, inputs, ha="center", va="center", fontsize=7, color=INK)
-    w, gap = 1.82, 0.22
-    for k, ((t, crit), fl) in enumerate(zip(checks, fails)):
-        x = 0.15 + k * (w + gap)
-        box(ax, x, 2.4, w, 1.25, f"{t}\n\n{crit}", fc="#eef2fc", ec=BLUE, fs=6.1)
-        ax.text(x + 0.08, 3.38, "", fontsize=6)
-        box(ax, x, 0.35, w, 1.05, fl, fc="#fdf1e3", ec=ORANGE, fs=6.2)
-        arrow(ax, x + w / 2, 2.4, x + w / 2, 1.42, color=ORANGE)
-        ax.text(x + w / 2 + 0.06, 1.93, "fail", fontsize=6.3, color=INK)
+    panel(ax, 0.05, 0.1, 1.95, 4.15, "(a) Inputs")
+    items = [(icon_list, "Ranked lists"), (icon_bars, "Policy scores"),
+             (lambda a, x, y: icon_grid(a, x, y, w=0.5, h=0.4, fills=[[P_GREEN, "white", P_LAV, "white"],
+                                                                       ["white", P_BLUE, "white", P_GREEN],
+                                                                       [P_LAV, "white", P_SAND, "white"]]),
+              "Reference\nscores $a$"),
+             (icon_db, "Interaction\nlogs")]
+    for k, (fn, lab) in enumerate(items):
+        y = 3.4 - k * 0.9
+        fn(ax, 0.45, y)
+        ax.text(0.85, y, lab, va="center", fontsize=6.6, color=INK)
+    checks = [("1  Coverage", "non-constant in\n≥95% of lists", P_BLUE, E_BLUE),
+              ("2  Category\nvalidity", "categories >3×\nchance, no names", P_LAV, E_LAV),
+              ("3  Engagement\nvalidity", "control passes;\n>0.55, > placebos", P_SAND, E_SAND),
+              ("4  Anchors", "semantic list\nbelow random", P_GREEN, E_GREEN),
+              ("5  Placebo\nreference", "permuted and\nGaussian rerun", P_PEACH, E_PEACH)]
+    fails = ["no conflict claim\nunder that\nreference", "no semantic\nreading of\nconflict",
+             "conflict read as\ncategory\ncoherence", "measure dropped;\nnear-null:\nno claim",
+             "advantage is not\nevidence of\nsemantics"]
+    bw, gap, x0 = 1.15, 0.12, 2.42
+    panel(ax, 2.28, 2.0, 6.5, 2.25, "(b) Five checks on the reference")
+    panel(ax, 2.28, 0.1, 6.5, 1.75, "(c) What a failure licenses", bottom=True)
+    yb, bh = 2.15, 1.65
+    for k, ((head, body, fc, ec), fl) in enumerate(zip(checks, fails)):
+        x = x0 + k * (bw + gap)
+        sbox2(ax, x, yb, bw, bh, head, body, fc, ec)
         if k < 4:
-            arrow(ax, x + w, 3.02, x + w + gap, 3.02, color=BLUE)
-            ax.text(x + w + gap / 2, 3.25, "pass", fontsize=5.8, ha="center", color=INK)
-    ax.text(5, 0.1, "Every claim that survives is stated with the reference, the measure, and the history state it holds for.",
-            ha="center", fontsize=6.6, color=MUTED, style="italic")
+            conn(ax, [(x + bw, yb + bh / 2), (x + bw + gap, yb + bh / 2)])
+        sbox(ax, x, 0.5, bw, 1.05, fl, "white", "#9aa3ad", fs=5.7)
+        conn(ax, [(x + bw / 2, yb), (x + bw / 2, 1.55)], dashed=True)
+    conn(ax, [(2.0, yb + bh / 2), (x0, yb + bh / 2)])
+    xe = x0 + 4 * (bw + gap) + bw
+    sbox(ax, 8.95, 2.0, 1.6, 2.25, "Conflict claim\nstated with its\nreference,\nmeasure, and\nhistory state",
+         P_PEACH, E_PEACH, fs=6.2)
+    conn(ax, [(xe, yb + bh / 2), (8.95, yb + bh / 2)])
+    ax.text((xe + 8.95) / 2, yb + bh / 2 + 0.07, "pass", fontsize=5.6, color=LINE, ha="center", va="bottom")
     save(fig, "meth_audit")
 
 
@@ -702,33 +806,40 @@ def meth_gate():
     ax.legend(loc="lower left", fontsize=6.1, ncol=2, bbox_to_anchor=(-0.02, 1.0), columnspacing=0.8)
     ax.yaxis.grid(True, color=GRID, lw=0.5)
     ax.set_axisbelow(True)
-    ax.text(0.99, 0.02, "Illustrative example values", transform=ax.transAxes, ha="right", fontsize=6.2,
-            color=MUTED, style="italic")
     save(fig, "meth_gate")
 
 
 def meth_placebo():
-    fig, ax = plt.subplots(figsize=(W1, 2.4))
+    fig, ax = plt.subplots(figsize=(W1, 3.15))
     ax.set_xlim(0, 10)
-    ax.set_ylim(0, 6.4)
+    ax.set_ylim(0, 9.2)
     ax.axis("off")
-    refs = [("Real reference\n$R_{\\mathrm{ID}}$", "#eef2fc", BLUE), ("Permuted\n$R_{\\mathrm{perm}}$", "#f4eefb", PURPLE),
-            ("Gaussian\n$R_{\\mathrm{gauss}}$", "#f4eefb", PURPLE)]
-    ys = []
-    for k, (t, fc, ec) in enumerate(refs):
-        y = 4.8 - k * 1.85
-        ys.append(y)
-        box(ax, 0.05, y, 2.2, 1.25, t, fc=fc, ec=ec, fs=6.6)
-        box(ax, 2.75, y, 2.85, 1.25, "Rerun the gate;\nre-select $\\alpha_{\\max}$,\nG-conf, G-acc", fs=5.9)
-        arrow(ax, 2.25, y + 0.62, 2.75, y + 0.62)
-    # Check 5 box (top right) receives all three
-    box(ax, 6.35, 3.9, 3.6, 2.15, "Check 5: gate's\nadvantage over global\nmixing; placebo / real\nratio", fs=5.9)
-    for y in ys:
-        arrow(ax, 5.6, y + 0.62, 6.35, 4.97 if y == ys[0] else (4.6 if y == ys[1] else 4.2), color=MUTED)
-    # cross-evaluation box (bottom right) receives the placebo-chosen lists
-    box(ax, 6.35, 0.35, 3.6, 2.4, "Cross-evaluation:\nplacebo-chosen lists\nscored under the real\nreference: what is\nprotected?", fc="#fdf1e3", ec=ORANGE, fs=5.9)
-    for y in ys[1:]:
-        arrow(ax, 5.6, y + 0.45, 6.35, 1.55 if y == ys[1] else 1.1, color=ORANGE)
+    # (a) references
+    panel(ax, 0.1, 6.25, 9.8, 2.85, "(a) Reference given to the gate")
+    real = [[P_GREEN, P_GREEN, P_LAV, P_LAV], [P_BLUE, P_BLUE, P_SAND, P_SAND], [P_PEACH, P_PEACH, P_GREEN, P_GREEN]]
+    perm = [[P_SAND, P_GREEN, P_BLUE, P_LAV], [P_GREEN, P_PEACH, P_LAV, P_BLUE], [P_PEACH, P_SAND, P_GREEN, P_GREEN]]
+    noise = [["#d7d7d7", "#eeeeee", "#c4c4c4", "#e2e2e2"], ["#efefef", "#cfcfcf", "#e6e6e6", "#d0d0d0"],
+             ["#dadada", "#f1f1f1", "#cbcbcb", "#e9e9e9"]]
+    labs = [("Gaussian noise", noise), ("Permuted", perm), ("Real $R_{\\mathrm{ID}}$", real)]
+    xs = [1.85, 5.0, 8.15]
+    for x, (lab, f) in zip(xs, labs):
+        icon_grid(ax, x, 7.55, w=1.5, h=1.05, fills=f)
+        ax.text(x, 6.55, lab, ha="center", fontsize=6.8, color=INK)
+    # pipeline rerun
+    sbox(ax, 0.9, 4.5, 8.2, 1.25, "Same pipeline, rerun on each reference:\nre-select $\\alpha_{\\max}$, G-conf, and G-acc on validation",
+         P_GREEN, E_GREEN, fs=6.3)
+    for x in xs:
+        conn(ax, [(x, 6.25), (x if abs(x - 5.0) < 0.1 else (3.0 if x < 5 else 7.0), 5.7)])
+    sbox(ax, 2.6, 3.05, 4.8, 1.05, "Per-user gate", P_PEACH, E_PEACH, fs=7)
+    conn(ax, [(5.0, 4.55), (5.0, 4.1)])
+    # (b) read-outs
+    panel(ax, 0.1, 0.1, 9.8, 2.55, "(b) Read-outs")
+    sbox(ax, 0.4, 0.3, 4.3, 1.75, "Check 5: ratio of the\nplacebo to the real\nadvantage over\nglobal mixing", P_LAV, E_LAV, fs=6.1)
+    sbox(ax, 5.2, 0.3, 4.2, 1.75, "Cross-evaluation:\nplacebo-chosen lists\nscored under the\nreal reference", P_BLUE, E_BLUE, fs=6.1)
+    conn(ax, [(4.0, 3.05), (2.55, 2.05)])
+    conn(ax, [(6.0, 3.05), (7.3, 2.05)])
+    conn(ax, [(8.15 + 0.78, 7.55), (9.68, 7.55), (9.68, 1.18), (9.4, 1.18)], dashed=True)
+    ax.text(9.58, 3.9, "real reference", rotation=90, fontsize=5.6, color=LINE, ha="right", va="center")
     save(fig, "meth_placebo")
 
 

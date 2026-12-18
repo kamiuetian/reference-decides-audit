@@ -4,3 +4,4 @@ pandas>=2.0
 tqdm>=4.66
 pytest>=8.0
 implicit>=0.7
+matplotlib>=3.7

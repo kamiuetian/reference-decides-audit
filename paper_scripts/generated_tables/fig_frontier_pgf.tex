@@ -1,0 +1,44 @@
+\begin{figure*}[!t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.7cm},
+  width=0.46\textwidth, height=5.4cm,
+  xlabel={Mean list conflict under $R_{\mathrm{ID}}$ (lower is better)}, ylabel={NDCG@10},
+  grid=major, grid style={gray!20}, tick label style={font=\footnotesize}, label style={font=\footnotesize},
+  title style={font=\small\bfseries}, scaled y ticks=false,
+  yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=3},
+  xticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2}]
+\nextgroupplot[title={(a) KuaiRec}, xmin=0.355, xmax=0.455, ymin=0.048, ymax=0.064,
+  legend to name=ctrllegend, legend columns=4, legend style={font=\scriptsize, draw=gray!50, /tikz/every even column/.append style={column sep=5pt}}]
+\addplot[dashed, thick, color=salGray, mark=square*, mark size=1.3pt] coordinates {
+(0.4322,0.04927)(0.4330,0.04986)(0.4338,0.05036)(0.4347,0.05085)(0.4355,0.05153)(0.4357,0.05232)(0.4339,0.05285)(0.4324,0.05349)(0.4304,0.05375)(0.4281,0.05400)(0.4260,0.05427)(0.4243,0.05489)(0.4242,0.05587)(0.4250,0.05733)(0.4280,0.05893)(0.4334,0.05993)(0.4375,0.06067)(0.4401,0.06124)(0.4419,0.06184)(0.4435,0.06237)(0.4452,0.06272)};
+\addlegendentry{Global mixing, $\alpha\in\{0,0.05,\ldots,1\}$}
+\addplot[thick, color=salBlue, mark=*, mark size=1.8pt] coordinates {(0.4322,0.04927)(0.4179,0.04976)(0.4022,0.05095)(0.3792,0.05222)(0.3687,0.05535)(0.3656,0.05855)};
+\addlegendentry{Per-user gate, $\alpha_{\max}$ sweep}
+\addplot[only marks, mark=star, mark size=4.5pt, very thick, color=salRed] coordinates {(0.36563,0.05855)};
+\addlegendentry{Gate (validation-selected $\alpha_{\max}$)}
+\addplot[only marks, mark=diamond*, mark size=2.6pt, color=salPurple] coordinates {(0.42803,0.05893)(0.42498,0.05733)};
+\addlegendentry{G-conf, G-acc}
+\addplot[dashed, salOrange!80, forget plot] coordinates {(0.4322,0.048)(0.4322,0.064)};
+\node[font=\scriptsize, anchor=north east] at (axis cs:0.4318,0.0492) {BC};
+\node[font=\scriptsize, anchor=south east] at (axis cs:0.4450,0.0628) {EV};
+\node[font=\scriptsize, anchor=east, xshift=-3pt] at (axis cs:0.42803,0.05900) {G-conf};
+\node[font=\scriptsize, anchor=east, xshift=-3pt] at (axis cs:0.42498,0.05725) {G-acc};
+\nextgroupplot[title={(b) KuaiRand}, xmin=0.37, xmax=0.515, ymin=0.0088, ymax=0.0125]
+\addplot[dashed, thick, color=salGray, mark=square*, mark size=1.3pt] coordinates {
+(0.5062,0.00923)(0.4940,0.00986)(0.4924,0.00983)(0.4873,0.01025)(0.4827,0.01062)(0.4808,0.01080)(0.4780,0.01107)(0.4763,0.01115)(0.4755,0.01116)(0.4738,0.01145)(0.4699,0.01174)(0.4641,0.01181)(0.4584,0.01173)(0.4532,0.01167)(0.4507,0.01161)(0.4471,0.01165)(0.4425,0.01196)(0.4368,0.01207)(0.4284,0.01187)(0.4170,0.01145)(0.3966,0.01121)};
+\addplot[thick, color=salBlue, mark=*, mark size=1.8pt] coordinates {(0.5062,0.00923)(0.4662,0.00947)(0.4468,0.00988)(0.4344,0.01043)(0.4134,0.01071)(0.3787,0.01120)};
+\addplot[only marks, mark=star, mark size=4.5pt, very thick, color=salRed] coordinates {(0.39254,0.01104)};
+\addplot[only marks, mark=diamond*, mark size=2.6pt, color=salPurple] coordinates {(0.44927,0.01094)};
+\addplot[dashed, salOrange!80] coordinates {(0.5062,0.0088)(0.5062,0.0125)};
+\node[font=\scriptsize, anchor=north east] at (axis cs:0.5058,0.0092) {BC};
+\node[font=\scriptsize, anchor=north west] at (axis cs:0.3970,0.0112) {EV $=$ G-conf};
+\node[font=\scriptsize, anchor=north west] at (axis cs:0.4500,0.0109) {G-acc};
+\end{groupplot}
+\end{tikzpicture}
+
+\vspace{0.2em}
+\pgfplotslegendfromname{ctrllegend}
+\caption{Accuracy--consistency frontiers under the item-complete reference (ten-seed means). Every point on the per-user curve has zero violations by construction; every global weight $\alpha>0$ leaves 43--52\% (KuaiRec) and 18--41\% (KuaiRand) of user--seed pairs with lists more conflicted than their own BC list. In (b), G-acc lies below the averaged global curve because its mean $\alpha$ of 0.54 averages per-seed choices, and the global curve peaks above EV at intermediate $\alpha$ (test means; not selected on validation). Conf only; the Gate's contrasts on $C_b$ and $R_\tau$ are in Table~\ref{tab:control}.}
+\label{fig:frontier}
+\end{figure*}

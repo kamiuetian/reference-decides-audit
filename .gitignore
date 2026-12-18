@@ -4,3 +4,4 @@ __pycache__/
 .pytest_cache/
 **/seeds/
 *.zip
+paper_scripts/figures/
